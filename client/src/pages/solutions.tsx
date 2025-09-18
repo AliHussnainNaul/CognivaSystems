@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { AnimatedSection } from "@/components/ui/animated-section";
+import { Head } from "@/components/Head";
 import { Server, RefreshCw, Lightbulb, CheckCircle, Calendar } from "lucide-react";
 
 export default function Solutions() {
@@ -46,6 +47,13 @@ export default function Solutions() {
 
   return (
     <div className="pt-16">
+      <Head 
+        title="AI Solutions & Services - Infrastructure, Automation & Custom Agents | Cogniva"
+        description="Comprehensive AI solutions including infrastructure setup, workflow automation, and custom AI agents. Transform your business operations with expert AI consulting services."
+        keywords="AI Infrastructure, Workflow Automation, Custom AI Agents, AI Solutions, Business Automation"
+        ogTitle="AI Solutions & Services | Cogniva"
+        ogUrl="https://cogniva.com/solutions"
+      />
       <section className="gradient-bg py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection>
@@ -96,14 +104,13 @@ export default function Solutions() {
                 Schedule a free consultation to discuss which solutions are right for your business and get a custom implementation plan.
               </p>
               <Link href="/contact">
-                <Button 
-                  size="lg"
-                  className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg font-semibold"
+                <span 
+                  className="inline-flex items-center justify-center rounded-md text-lg font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 cursor-pointer"
                   data-testid="button-book-consultation"
                 >
                   Book a Consultation
                   <Calendar className="w-5 h-5 ml-2" />
-                </Button>
+                </span>
               </Link>
             </div>
           </AnimatedSection>

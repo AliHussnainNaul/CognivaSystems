@@ -1,5 +1,6 @@
 import { AnimatedSection } from "@/components/ui/animated-section";
 import { Card, CardContent } from "@/components/ui/card";
+import { Head } from "@/components/Head";
 import { CheckCircle, Shield, TrendingUp, User } from "lucide-react";
 
 export default function About() {
@@ -23,6 +24,13 @@ export default function About() {
 
   return (
     <div className="pt-16">
+      <Head 
+        title="About Cogniva - AI Consulting Founded by Legal & Tech Expert"
+        description="Learn about Cogniva's unique approach to AI consulting, founded by a lawyer turned AI consultant. Bridging business expertise and cutting-edge AI technology for practical, compliant solutions."
+        keywords="About Cogniva, AI Consulting Company, Legal Tech Expert, AI Business Solutions"
+        ogTitle="About Cogniva - AI Consulting Experts"
+        ogUrl="https://cogniva.com/about"
+      />
       <section className="py-20 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection>

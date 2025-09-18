@@ -2,11 +2,18 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { AnimatedSection, FadeIn } from "@/components/ui/animated-section";
+import { Head } from "@/components/Head";
 import { ArrowRight, DollarSign, RefreshCw, TrendingUp, CheckCircle } from "lucide-react";
 
 export default function Home() {
   return (
     <div className="pt-16">
+      <Head 
+        title="Cogniva - Future-Proof Your Business with AI | AI Consulting & Automation"
+        description="Cogniva helps businesses cut costs, boost efficiency, and scale with AI automation & infrastructure. Expert AI consulting for law firms, real estate, and retail."
+        keywords="AI Consulting, AI Automation, Business AI Solutions, AI Infrastructure, Workflow Automation, Custom AI Agents"
+        ogUrl="https://cogniva.com/"
+      />
       {/* Hero Section */}
       <section className="hero-gradient min-h-screen flex items-center">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
@@ -19,14 +26,13 @@ export default function Home() {
               Cogniva helps businesses cut costs, boost efficiency, and scale with AI automation & infrastructure.
             </p>
             <Link href="/contact">
-              <Button 
-                size="lg" 
-                className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg font-semibold"
+              <span 
+                className="inline-flex items-center justify-center rounded-md text-lg font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 cursor-pointer"
                 data-testid="button-hero-cta"
               >
                 Book a Free AI Discovery Call
                 <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
+              </span>
             </Link>
           </FadeIn>
         </div>
@@ -129,20 +135,20 @@ export default function Home() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href="/solutions">
-                  <Button 
-                    className="bg-primary hover:bg-primary/90 text-primary-foreground"
+                  <span 
+                    className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4 py-2 cursor-pointer"
                     data-testid="button-explore-solutions"
                   >
                     Explore Solutions
-                  </Button>
+                  </span>
                 </Link>
                 <Link href="/about">
-                  <Button 
-                    variant="secondary"
+                  <span 
+                    className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-secondary text-secondary-foreground hover:bg-secondary/80 h-10 px-4 py-2 cursor-pointer"
                     data-testid="button-learn-story"
                   >
                     Learn Our Story
-                  </Button>
+                  </span>
                 </Link>
               </div>
             </div>

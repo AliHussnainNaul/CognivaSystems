@@ -6,6 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { AnimatedSection } from "@/components/ui/animated-section";
+import { Head } from "@/components/Head";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
 import { Mail, MapPin, Clock, Calendar, Send } from "lucide-react";
@@ -75,6 +76,13 @@ export default function Contact() {
 
   return (
     <div className="pt-16">
+      <Head 
+        title="Contact Cogniva - Get Your Free AI Consultation | AI Consulting"
+        description="Ready to transform your business with AI? Contact Cogniva for a free consultation. Get expert AI automation and infrastructure solutions tailored to your business needs."
+        keywords="Contact AI Consultant, Free AI Consultation, AI Business Solutions, Book AI Discovery Call"
+        ogTitle="Contact Cogniva - Free AI Consultation"
+        ogUrl="https://cogniva.com/contact"
+      />
       <section className="gradient-bg py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection>

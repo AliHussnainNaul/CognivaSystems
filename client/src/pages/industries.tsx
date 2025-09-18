@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { AnimatedSection } from "@/components/ui/animated-section";
+import { Head } from "@/components/Head";
 import { ArrowRight, CheckCircle } from "lucide-react";
 
 export default function Industries() {
@@ -42,6 +43,13 @@ export default function Industries() {
 
   return (
     <div className="pt-16">
+      <Head 
+        title="Industries - AI Solutions for Law, Real Estate & Retail | Cogniva"
+        description="Specialized AI solutions for law firms, real estate agencies, and retail businesses. Streamline operations, automate workflows, and boost efficiency with industry-specific AI consulting."
+        keywords="AI for Law Firms, Real Estate AI Automation, Retail AI Solutions, Legal Tech, Property Management AI"
+        ogTitle="Industry-Specific AI Solutions | Cogniva"
+        ogUrl="https://cogniva.com/industries"
+      />
       <section className="py-20 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection>
@@ -84,13 +92,13 @@ export default function Industries() {
                       ))}
                     </ul>
                     <Link href="/contact">
-                      <Button 
-                        className="bg-primary hover:bg-primary/90 text-primary-foreground"
+                      <span 
+                        className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4 py-2 cursor-pointer"
                         data-testid={`button-see-solutions-${industry.title.toLowerCase().replace(/\s+/g, '-')}`}
                       >
                         See Solutions
                         <ArrowRight className="w-4 h-4 ml-2" />
-                      </Button>
+                      </span>
                     </Link>
                   </div>
                 </div>
