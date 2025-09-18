@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { AnimatedSection, FadeIn } from "@/components/ui/animated-section";
 import { Head } from "@/components/Head";
+import { TestimonialsSection } from "@/components/testimonials";
 import { ArrowRight, DollarSign, RefreshCw, TrendingUp, CheckCircle } from "lucide-react";
 
 export default function Home() {
@@ -38,25 +39,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Client Logos Section */}
-      <section className="bg-muted py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <AnimatedSection>
-            <div className="text-center mb-12">
-              <p className="text-muted-foreground text-lg">Trusted by forward-thinking businesses</p>
-            </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 items-center justify-items-center">
-              {[1, 2, 3, 4, 5, 6].map((i) => (
-                <Card key={i} className="w-full h-20 flex items-center justify-center shadow-sm">
-                  <CardContent className="p-0">
-                    <span className="text-muted-foreground font-medium">Client Logo</span>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          </AnimatedSection>
-        </div>
-      </section>
+      {/* Testimonials Section */}
+      <TestimonialsSection />
 
       {/* Core Value Cards */}
       <section className="py-20 bg-background">
