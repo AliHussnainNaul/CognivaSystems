@@ -31,14 +31,14 @@ export default function Navigation() {
             <div className="ml-10 flex items-baseline space-x-8">
               {navItems.map((item) => (
                 <Link key={item.href} href={item.href}>
-                  <a 
-                    className={`font-medium transition-colors hover:text-primary ${
+                  <span 
+                    className={`font-medium transition-colors hover:text-primary cursor-pointer ${
                       location === item.href ? "text-primary" : "text-muted-foreground"
                     }`}
                     data-testid={`nav-${item.label.toLowerCase()}`}
                   >
                     {item.label}
-                  </a>
+                  </span>
                 </Link>
               ))}
             </div>
@@ -80,15 +80,15 @@ export default function Navigation() {
           <div className="px-2 pt-2 pb-3 space-y-1 bg-background border-t border-border">
             {navItems.map((item) => (
               <Link key={item.href} href={item.href}>
-                <a 
-                  className={`block px-3 py-2 font-medium ${
+                <span 
+                  className={`block px-3 py-2 font-medium cursor-pointer ${
                     location === item.href ? "text-primary" : "text-muted-foreground"
                   }`}
                   onClick={() => setIsMobileMenuOpen(false)}
                   data-testid={`mobile-nav-${item.label.toLowerCase()}`}
                 >
                   {item.label}
-                </a>
+                </span>
               </Link>
             ))}
             <Link href="/contact">

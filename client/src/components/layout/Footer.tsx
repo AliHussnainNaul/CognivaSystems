@@ -23,23 +23,23 @@ export default function Footer() {
             <ul className="space-y-2 text-gray-300">
               <li>
                 <Link href="/solutions">
-                  <a className="hover:text-primary transition-colors" data-testid="footer-ai-infrastructure">
+                  <span className="hover:text-primary transition-colors cursor-pointer" data-testid="footer-ai-infrastructure">
                     AI Infrastructure
-                  </a>
+                  </span>
                 </Link>
               </li>
               <li>
                 <Link href="/solutions">
-                  <a className="hover:text-primary transition-colors" data-testid="footer-workflow-automation">
+                  <span className="hover:text-primary transition-colors cursor-pointer" data-testid="footer-workflow-automation">
                     Workflow Automation
-                  </a>
+                  </span>
                 </Link>
               </li>
               <li>
                 <Link href="/solutions">
-                  <a className="hover:text-primary transition-colors" data-testid="footer-custom-ai-agents">
+                  <span className="hover:text-primary transition-colors cursor-pointer" data-testid="footer-custom-ai-agents">
                     Custom AI Agents
-                  </a>
+                  </span>
                 </Link>
               </li>
             </ul>
@@ -51,23 +51,23 @@ export default function Footer() {
             <ul className="space-y-2 text-gray-300">
               <li>
                 <Link href="/industries">
-                  <a className="hover:text-primary transition-colors" data-testid="footer-law-firms">
+                  <span className="hover:text-primary transition-colors cursor-pointer" data-testid="footer-law-firms">
                     Law Firms
-                  </a>
+                  </span>
                 </Link>
               </li>
               <li>
                 <Link href="/industries">
-                  <a className="hover:text-primary transition-colors" data-testid="footer-real-estate">
+                  <span className="hover:text-primary transition-colors cursor-pointer" data-testid="footer-real-estate">
                     Real Estate
-                  </a>
+                  </span>
                 </Link>
               </li>
               <li>
                 <Link href="/industries">
-                  <a className="hover:text-primary transition-colors" data-testid="footer-retail-services">
+                  <span className="hover:text-primary transition-colors cursor-pointer" data-testid="footer-retail-services">
                     Retail & Services
-                  </a>
+                  </span>
                 </Link>
               </li>
             </ul>
