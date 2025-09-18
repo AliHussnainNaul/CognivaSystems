@@ -1,0 +1,91 @@
+Build me a production-ready website for my company "Cogniva".
+
+Company Info:
+
+Cogniva is an AI consulting company based in Florida, offering AI automation, AI infrastructure, and industry-specific AI solutions to businesses.
+
+The goal is to look modern, premium, and trustworthy — like Accenture, Deloitte, or McKinsey, but with a tech startup edge (think OpenAI/Anthropic style).
+
+Design & Tech Stack:
+
+Use Next.js (latest version) with TailwindCSS for styling.
+
+Clean, minimal design → lots of white space, black/gray primary tones, Cogniva accent color (deep electric blue #0046FF).
+
+Include animations using Framer Motion (subtle fade-ins, slide-ins).
+
+Use shadcn/ui for components (cards, buttons, etc.).
+
+Website Structure:
+
+Homepage (cogniva.com)
+
+Hero section: Bold headline → “Future-Proof Your Business with AI.”
+
+Subtext: “Cogniva helps businesses cut costs, boost efficiency, and scale with AI automation & infrastructure.”
+
+Call-to-action button: “Book a Free AI Discovery Call.”
+
+Background: Subtle abstract AI-style gradient/mesh.
+
+Client logos section (placeholder for now).
+
+3 core value cards: “Save Costs”, “Automate Workflows”, “Scale Smarter.”
+
+Short section introducing Cogniva as AI consultants who combine legal & technical expertise.
+
+Industries Page (cogniva.com/industries)
+
+Sections for verticals:
+
+Law Firms → “Streamline intake, case management, and client follow-ups with AI.”
+
+Real Estate → “Automated lead nurturing, property matching, and agent productivity tools.”
+
+Retail & Services → “AI-powered CRMs, scheduling, and customer engagement automation.”
+
+Each with CTA: “See Solutions.”
+
+Solutions Page (cogniva.com/solutions)
+
+Outline 3 main offers:
+
+AI Infrastructure Setup (CRM + central hub).
+
+Workflow Automation (sales, operations, client handling).
+
+Custom AI Agents (chatbots, research assistants, intake bots).
+
+CTA: “Book a Consultation.”
+
+About Page (cogniva.com/about)
+
+Company story: “Founded by a lawyer turned AI consultant, Cogniva bridges business and technology.”
+
+Mission statement: “Helping businesses stay competitive in the AI era.”
+
+Professional, simple headshot placeholder for founder.
+
+Contact Page (cogniva.com/contact)
+
+Simple form: Name, Email, Company, Message.
+
+Button: “Send Inquiry.”
+
+Also include Calendly embed placeholder for scheduling calls.
+
+Other Details:
+
+Mobile-first responsive design.
+
+SEO-friendly setup with metadata tags for “AI Consulting,” “AI Automation,” “Business AI Solutions.”
+
+Include favicon + clean typography (Inter or similar).
+
+Keep it lightweight, fast, and scalable for future additions.
+
+Delivery:
+
+Generate full codebase in Next.js with Tailwind + shadcn/ui, structured in components.
+
+Provide instructions on how to deploy on Vercel.
