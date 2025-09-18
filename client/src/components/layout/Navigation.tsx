@@ -11,7 +11,9 @@ export default function Navigation() {
     { href: "/", label: "Home" },
     { href: "/industries", label: "Industries" },
     { href: "/solutions", label: "Solutions" },
+    { href: "/case-studies", label: "Case Studies" },
     { href: "/about", label: "About" },
+    { href: "/blog", label: "Blog" },
     { href: "/contact", label: "Contact" },
   ];
 

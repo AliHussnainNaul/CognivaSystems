@@ -9,6 +9,10 @@ import Industries from "@/pages/industries";
 import Solutions from "@/pages/solutions";
 import About from "@/pages/about";
 import Contact from "@/pages/contact";
+import Blog from "@/pages/blog";
+import BlogPost from "@/pages/blog-post";
+import CaseStudies from "@/pages/case-studies";
+import CaseStudyDetail from "@/pages/case-study-detail";
 import Navigation from "@/components/layout/Navigation";
 import Footer from "@/components/layout/Footer";
 
@@ -21,6 +25,10 @@ function Router() {
         <Route path="/industries" component={Industries} />
         <Route path="/solutions" component={Solutions} />
         <Route path="/about" component={About} />
+        <Route path="/blog" component={Blog} />
+        <Route path="/blog/:slug" component={BlogPost} />
+        <Route path="/case-studies" component={CaseStudies} />
+        <Route path="/case-studies/:slug" component={CaseStudyDetail} />
         <Route path="/contact" component={Contact} />
         <Route component={NotFound} />
       </Switch>
