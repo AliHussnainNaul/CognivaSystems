@@ -14,6 +14,7 @@ import BlogPost from "@/pages/blog-post";
 import CaseStudies from "@/pages/case-studies";
 import CaseStudyDetail from "@/pages/case-study-detail";
 import LawFirms from "@/pages/law-firms";
+import RealEstate from "@/pages/real-estate";
 import Navigation from "@/components/layout/Navigation";
 import Footer from "@/components/layout/Footer";
 
@@ -26,6 +27,7 @@ function Router() {
         <Route path="/industries" component={Industries} />
         <Route path="/solutions" component={Solutions} />
         <Route path="/law-firms" component={LawFirms} />
+        <Route path="/real-estate" component={RealEstate} />
         <Route path="/about" component={About} />
         <Route path="/blog" component={Blog} />
         <Route path="/blog/:slug" component={BlogPost} />

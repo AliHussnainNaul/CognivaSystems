@@ -40,7 +40,7 @@ export default function LawFirms() {
             <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-4xl mx-auto leading-relaxed">
               Streamline operations, reduce costs, and stay ahead in the legal industry with AI-driven systems designed for compliance, privacy, and efficiency.
             </p>
-            <Link href="/contact">
+            <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
               <Button 
                 size="lg" 
                 className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg font-semibold"
@@ -49,7 +49,7 @@ export default function LawFirms() {
                 Book a Free Discovery Call
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
-            </Link>
+            </a>
           </FadeIn>
         </div>
       </section>
@@ -297,7 +297,7 @@ export default function LawFirms() {
                   Join forward-thinking law firms that are already transforming their practice with AI. 
                   Book a free discovery call to discuss your specific needs and see how we can help.
                 </p>
-                <Link href="/contact">
+                <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
                   <Button 
                     size="lg" 
                     className="bg-primary hover:bg-primary/90 text-primary-foreground px-12 py-4 text-lg font-semibold"
@@ -306,7 +306,7 @@ export default function LawFirms() {
                     Book a Free Discovery Call
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </Button>
-                </Link>
+                </a>
               </CardContent>
             </Card>
           </AnimatedSection>

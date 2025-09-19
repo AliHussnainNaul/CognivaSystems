@@ -80,7 +80,11 @@ export default function Industries() {
                         </li>
                       ))}
                     </ul>
-                    <Link href={industry.title === "Law Firms" ? "/law-firms" : "/contact"}>
+                    <Link href={
+                      industry.title === "Law Firms" ? "/law-firms" : 
+                      industry.title === "Real Estate" ? "/real-estate" : 
+                      "/contact"
+                    }>
                       <span 
                         className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4 py-2 cursor-pointer"
                         data-testid={`button-see-solutions-${industry.title.toLowerCase().replace(/\s+/g, '-')}`}

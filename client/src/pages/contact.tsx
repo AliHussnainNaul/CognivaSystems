@@ -180,18 +180,17 @@ export default function Contact() {
                     Prefer to talk directly? Schedule a free 30-minute consultation to discuss your AI automation needs.
                   </p>
                   
-                  {/* Calendly Embed Placeholder */}
-                  <div className="bg-muted rounded-lg p-8 text-center min-h-[400px] flex items-center justify-center">
-                    <div>
-                      <Calendar className="w-16 h-16 text-primary mx-auto mb-4" />
-                      <h3 className="text-lg font-semibold text-foreground mb-2">Calendly Integration</h3>
-                      <p className="text-muted-foreground mb-4">
-                        Interactive calendar booking system will be embedded here
-                      </p>
-                      <div className="text-sm text-muted-foreground">
-                        Calendly embed placeholder - integrate with your scheduling system
-                      </div>
-                    </div>
+                  {/* Calendly Embed */}
+                  <div className="bg-background rounded-lg overflow-hidden border border-border min-h-[600px]">
+                    <iframe
+                      src="https://calendly.com/alihussnain16132/30min"
+                      width="100%"
+                      height="600"
+                      frameBorder="0"
+                      title="Schedule a meeting with Cogniva"
+                      className="w-full"
+                      data-testid="calendly-embed"
+                    ></iframe>
                   </div>
                   
                   <Card className="mt-6 p-4 bg-primary/5">
