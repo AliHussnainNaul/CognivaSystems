@@ -1,0 +1,81 @@
+🔹 Page Layout
+1. Hero Section (Top of the Page)
+
+Headline: “AI Solutions Tailored for Law Firms”
+
+Subtext: Streamline operations, reduce costs, and stay ahead in the legal industry with AI-driven systems designed for compliance, privacy, and efficiency.
+
+Visual: Professional illustration or image of a digital “AI-powered law office” (think sleek dashboards, documents flowing into automation).
+
+CTA button: “Book a Free Discovery Call”
+
+2. Pain Points Section (Why Law Firms Need AI)
+
+Title: “The Challenges Law Firms Face Today”
+Use a 3-column layout with icons:
+
+⚖️ Time-Consuming Admin Work – Intake forms, client emails, and document drafting drain hours every week.
+
+🗂️ Data Fragmentation – Case files scattered across SaaS tools, emails, and drives.
+
+🔒 Privacy & Compliance Concerns – Risk of leaks when using generic AI platforms.
+
+3. Our Solutions (What You Offer)
+
+Title: “Our AI-Powered Legal Solutions”
+
+Make this a grid or cards section with hover animations. Each card has an icon + short description:
+
+📑 Automated Intake & Summaries
+Clients submit forms → AI extracts details → Lawyers get a concise summary.
+
+📂 Centralized AI-Ready Hub
+All case data, contracts, and notes in one private system. Search & analyze instantly.
+
+🖋️ Contract Drafting & Review AI
+Generate first drafts and highlight risky clauses in seconds.
+
+📅 Smart Scheduling & CRM
+AI manages follow-ups, deadlines, and client communication.
+
+🔍 Knowledge Retrieval
+Ask questions against your internal case files—get answers instantly.
+
+4. Compliance & Privacy Section
+
+Headline: “Your Data, Fully Secure”
+
+Explain that solutions are privately hosted (no third-party exposure).
+
+Mention data ownership, GDPR, and client confidentiality.
+
+Visual: A lock/shield icon + clean background.
+
+5. Results Section (Value Proposition)
+
+Headline: “The Impact on Your Firm”
+Show results with numbers:
+
+⏳ Save 100+ hours/month on admin work.
+
+💰 Cut costs by 30–40% on SaaS tools.
+
+⚡ Boost client response speed by 5x.
+
+6. Call to Action (Bottom)
+
+Big banner with:
+
+“Ready to Future-Proof Your Firm with AI?”
+
+Button: “Book a Free Discovery Call” (leads to your calendar/contact form).
+
+🔹 Visual Style
+
+Colors: Professional (dark blue, white, accents of gold or green).
+
+Typography: Serif font for headings (law = authority), clean sans-serif for body text.
+
+Layout: White space, clean grid, not cluttered.
+
+Icons/Illustrations: Minimal, modern, industry-relevant.

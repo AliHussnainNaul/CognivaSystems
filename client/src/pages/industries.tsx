@@ -27,26 +27,15 @@ export default function Industries() {
       ],
       image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
       imageAlt: "Modern real estate office"
-    },
-    {
-      title: "Retail & Services",
-      description: "AI-powered CRMs, scheduling, and customer engagement automation. Enhance customer experience while reducing operational overhead through intelligent automation.",
-      features: [
-        "Smart customer relationship management",
-        "Automated appointment scheduling",
-        "Personalized customer engagement"
-      ],
-      image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
-      imageAlt: "Modern retail customer service"
     }
   ];
 
   return (
     <div className="pt-16">
       <Head 
-        title="Industries - AI Solutions for Law, Real Estate & Retail | Cogniva"
-        description="Specialized AI solutions for law firms, real estate agencies, and retail businesses. Streamline operations, automate workflows, and boost efficiency with industry-specific AI consulting."
-        keywords="AI for Law Firms, Real Estate AI Automation, Retail AI Solutions, Legal Tech, Property Management AI"
+        title="Industries - AI Solutions for Law Firms & Real Estate | Cogniva"
+        description="Specialized AI solutions for law firms and real estate agencies. Streamline operations, automate workflows, and boost efficiency with industry-specific AI consulting."
+        keywords="AI for Law Firms, Real Estate AI Automation, Legal Tech, Property Management AI"
         ogTitle="Industry-Specific AI Solutions | Cogniva"
         ogUrl="https://cogniva.com/industries"
       />
@@ -91,7 +80,7 @@ export default function Industries() {
                         </li>
                       ))}
                     </ul>
-                    <Link href="/contact">
+                    <Link href={industry.title === "Law Firms" ? "/law-firms" : "/contact"}>
                       <span 
                         className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4 py-2 cursor-pointer"
                         data-testid={`button-see-solutions-${industry.title.toLowerCase().replace(/\s+/g, '-')}`}
