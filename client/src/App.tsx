@@ -13,10 +13,12 @@ import LawFirms from "@/pages/law-firms";
 import RealEstate from "@/pages/real-estate";
 import Navigation from "@/components/layout/Navigation";
 import Footer from "@/components/layout/Footer";
+import ScrollToTop from "@/components/ScrollToTop";
 
 function Router() {
   return (
     <div className="min-h-screen">
+      <ScrollToTop />
       <Navigation />
       <Switch>
         <Route path="/" component={Home} />
