@@ -69,8 +69,8 @@ export default function LawFirms() {
             <AnimatedSection delay={0.2}>
               <Card className="p-8 text-center card-hover">
                 <CardContent className="p-0">
-                  <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-6">
-                    <Scale className="w-8 h-8 text-primary" />
+                  <div className="w-16 h-16 bg-red-500/10 rounded-lg flex items-center justify-center mx-auto mb-6">
+                    <Scale className="w-8 h-8 text-red-500" />
                   </div>
                   <h3 className="text-xl font-bold text-foreground mb-4">Time-Consuming Admin Work</h3>
                   <p className="text-muted-foreground leading-relaxed">
@@ -83,8 +83,8 @@ export default function LawFirms() {
             <AnimatedSection delay={0.4}>
               <Card className="p-8 text-center card-hover">
                 <CardContent className="p-0">
-                  <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-6">
-                    <FolderOpen className="w-8 h-8 text-primary" />
+                  <div className="w-16 h-16 bg-orange-500/10 rounded-lg flex items-center justify-center mx-auto mb-6">
+                    <FolderOpen className="w-8 h-8 text-orange-500" />
                   </div>
                   <h3 className="text-xl font-bold text-foreground mb-4">Data Fragmentation</h3>
                   <p className="text-muted-foreground leading-relaxed">
@@ -97,8 +97,8 @@ export default function LawFirms() {
             <AnimatedSection delay={0.6}>
               <Card className="p-8 text-center card-hover">
                 <CardContent className="p-0">
-                  <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-6">
-                    <Lock className="w-8 h-8 text-primary" />
+                  <div className="w-16 h-16 bg-yellow-500/10 rounded-lg flex items-center justify-center mx-auto mb-6">
+                    <Lock className="w-8 h-8 text-yellow-500" />
                   </div>
                   <h3 className="text-xl font-bold text-foreground mb-4">Privacy & Compliance Concerns</h3>
                   <p className="text-muted-foreground leading-relaxed">
@@ -243,12 +243,12 @@ export default function LawFirms() {
 
           <div className="grid md:grid-cols-3 gap-8">
             <AnimatedSection delay={0.2}>
-              <Card className="p-8 text-center bg-primary/5 border-primary/20">
+              <Card className="p-8 text-center bg-blue-500/5 border-blue-500/20">
                 <CardContent className="p-0">
-                  <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-6">
-                    <Clock className="w-8 h-8 text-primary" />
+                  <div className="w-16 h-16 bg-blue-500/10 rounded-lg flex items-center justify-center mx-auto mb-6">
+                    <Clock className="w-8 h-8 text-blue-500" />
                   </div>
-                  <div className="text-4xl font-bold text-primary mb-2">100+</div>
+                  <div className="text-4xl font-bold text-blue-600 mb-2">100+</div>
                   <h3 className="text-lg font-semibold text-foreground mb-2">Hours Saved Monthly</h3>
                   <p className="text-muted-foreground">Eliminate admin work and focus on high-value legal strategy</p>
                 </CardContent>
@@ -256,12 +256,12 @@ export default function LawFirms() {
             </AnimatedSection>
 
             <AnimatedSection delay={0.4}>
-              <Card className="p-8 text-center bg-primary/5 border-primary/20">
+              <Card className="p-8 text-center bg-green-500/5 border-green-500/20">
                 <CardContent className="p-0">
-                  <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-6">
-                    <DollarSign className="w-8 h-8 text-primary" />
+                  <div className="w-16 h-16 bg-green-500/10 rounded-lg flex items-center justify-center mx-auto mb-6">
+                    <DollarSign className="w-8 h-8 text-green-500" />
                   </div>
-                  <div className="text-4xl font-bold text-primary mb-2">30-40%</div>
+                  <div className="text-4xl font-bold text-green-600 mb-2">30-40%</div>
                   <h3 className="text-lg font-semibold text-foreground mb-2">Cost Reduction</h3>
                   <p className="text-muted-foreground">Cut costs on SaaS tools through integrated solutions</p>
                 </CardContent>
@@ -269,12 +269,12 @@ export default function LawFirms() {
             </AnimatedSection>
 
             <AnimatedSection delay={0.6}>
-              <Card className="p-8 text-center bg-primary/5 border-primary/20">
+              <Card className="p-8 text-center bg-purple-500/5 border-purple-500/20">
                 <CardContent className="p-0">
-                  <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-6">
-                    <Zap className="w-8 h-8 text-primary" />
+                  <div className="w-16 h-16 bg-purple-500/10 rounded-lg flex items-center justify-center mx-auto mb-6">
+                    <Zap className="w-8 h-8 text-purple-500" />
                   </div>
-                  <div className="text-4xl font-bold text-primary mb-2">5x</div>
+                  <div className="text-4xl font-bold text-purple-600 mb-2">5x</div>
                   <h3 className="text-lg font-semibold text-foreground mb-2">Faster Response Speed</h3>
                   <p className="text-muted-foreground">Boost client response speed and satisfaction</p>
                 </CardContent>

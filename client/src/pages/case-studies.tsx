@@ -65,7 +65,7 @@ export default function CaseStudies() {
       />
       
       {/* Hero Section */}
-      <section className="gradient-bg py-20">
+      <section className="hero-gradient py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeIn>
             <div className="text-center">
@@ -91,9 +91,17 @@ export default function CaseStudies() {
             <div className="grid md:grid-cols-2 gap-8" data-testid="case-studies-grid">
               {caseStudies.map((caseStudy: CaseStudy, index: number) => (
                 <AnimatedSection key={caseStudy.id} delay={0.1 * index}>
-                  <Card className="h-full card-hover border border-border group overflow-hidden">
+                  <Card className={`h-full card-hover border group overflow-hidden ${
+                    caseStudy.industry === "Legal Services" 
+                      ? "border-blue-200 dark:border-blue-800 bg-gradient-to-br from-blue-50/50 to-indigo-50/50 dark:from-blue-950/10 dark:to-indigo-950/10" 
+                      : "border-green-200 dark:border-green-800 bg-gradient-to-br from-green-50/50 to-emerald-50/50 dark:from-green-950/10 dark:to-emerald-950/10"
+                  }`}>
                     <CardHeader className="p-0">
-                      <div className="aspect-video bg-gradient-to-br from-primary/10 to-primary/5 relative">
+                      <div className={`aspect-video relative ${
+                        caseStudy.industry === "Legal Services" 
+                          ? "bg-gradient-to-br from-blue-400/20 to-indigo-600/20" 
+                          : "bg-gradient-to-br from-green-400/20 to-emerald-600/20"
+                      }`}>
                         {caseStudy.imageUrl ? (
                           <img 
                             src={caseStudy.imageUrl} 
@@ -103,6 +111,9 @@ export default function CaseStudies() {
                         ) : (
                           <div className="flex items-center justify-center h-full">
                             <div className="text-center">
+                              <Building className={`w-16 h-16 mx-auto mb-4 ${
+                                caseStudy.industry === "Legal Services" ? "text-blue-500" : "text-green-500"
+                              }`} />
                               <div className="w-16 h-16 bg-primary/20 rounded-lg flex items-center justify-center mx-auto mb-4">
                                 <Building className="w-8 h-8 text-primary" />
                               </div>
