@@ -10,10 +10,7 @@ export default function Navigation() {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/industries", label: "Industries" },
-    { href: "/solutions", label: "Solutions" },
     { href: "/case-studies", label: "Case Studies" },
-    { href: "/about", label: "About" },
-    { href: "/blog", label: "Blog" },
     { href: "/contact", label: "Contact" },
   ];
 
@@ -48,14 +45,14 @@ export default function Navigation() {
           
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Link href="/contact">
+            <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
               <span 
                 className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4 py-2 cursor-pointer"
                 data-testid="button-book-call"
               >
                 Book Free Call
               </span>
-            </Link>
+            </a>
           </div>
           
           {/* Mobile menu button */}
@@ -93,7 +90,7 @@ export default function Navigation() {
                 </span>
               </Link>
             ))}
-            <Link href="/contact">
+            <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
               <span 
                 className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4 py-2 mx-3 mt-4 w-auto cursor-pointer"
                 onClick={() => setIsMobileMenuOpen(false)}
@@ -101,7 +98,7 @@ export default function Navigation() {
               >
                 Book Free Call
               </span>
-            </Link>
+            </a>
           </div>
         </div>
       )}
