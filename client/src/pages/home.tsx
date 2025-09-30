@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { AnimatedSection, FadeIn } from "@/components/ui/animated-section";
 import { Head } from "@/components/Head";
 import TestimonialsSectionWrapper from "@/components/testimonials";
+import { Counter } from "@/components/ui/counter";
 import { 
   ArrowRight, 
   DollarSign, 
@@ -296,71 +297,108 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Results & Impact Section */}
-      <section className="py-20 bg-background">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* Proven AI Transformation Section */}
+      <section className="py-24 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 relative overflow-hidden">
+        {/* Futuristic Background Elements */}
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#0a0a0a_1px,transparent_1px),linear-gradient(to_bottom,#0a0a0a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)] opacity-20" />
+        <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl" />
+        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-green-500/10 rounded-full blur-3xl" />
+        
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <AnimatedSection>
             <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-                Measurable Business Impact
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6">
+                Proven AI Transformation
               </h2>
-              <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Real results from businesses that redesigned their operations for the AI era.
+              <p className="text-xl text-slate-300 max-w-3xl mx-auto">
+                Across industries, our clients see measurable gains that redefine how business gets done.
               </p>
             </div>
           </AnimatedSection>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {/* Card 1: Time Saved */}
             <AnimatedSection delay={0.2}>
-              <Card className="p-6 text-center bg-gradient-to-br from-blue-500/5 to-cyan-500/5 border-blue-500/20 card-hover">
-                <CardContent className="p-0">
-                  <div className="w-14 h-14 bg-blue-500/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                    <Clock className="w-7 h-7 text-blue-500" />
+              <div className="relative group">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-blue-500/20 rounded-2xl text-center hover:border-blue-500/40 transition-all duration-300">
+                  <div className="w-20 h-20 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-blue-500/50">
+                    <Clock className="w-10 h-10 text-white" />
                   </div>
-                  <div className="text-3xl font-bold text-blue-600 dark:text-blue-400 mb-1">500+ hrs</div>
-                  <h3 className="text-sm font-semibold text-foreground mb-1">Time Saved Annually</h3>
-                  <p className="text-xs text-muted-foreground">Per business through automation</p>
-                </CardContent>
-              </Card>
+                  <Counter 
+                    end={500} 
+                    suffix="+" 
+                    className="text-5xl font-extrabold bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent mb-3" 
+                  />
+                  <h3 className="text-lg font-bold text-white mb-2">Hours Saved Annually</h3>
+                  <p className="text-sm text-slate-400 leading-relaxed">
+                    Every client cuts hundreds of hours of repetitive work with AI-driven redesigns.
+                  </p>
+                </div>
+              </div>
             </AnimatedSection>
 
+            {/* Card 2: Admin Time Reduced */}
             <AnimatedSection delay={0.3}>
-              <Card className="p-6 text-center bg-gradient-to-br from-green-500/5 to-emerald-500/5 border-green-500/20 card-hover">
-                <CardContent className="p-0">
-                  <div className="w-14 h-14 bg-green-500/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                    <DollarSign className="w-7 h-7 text-green-500" />
+              <div className="relative group">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-green-500 to-emerald-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-green-500/20 rounded-2xl text-center hover:border-green-500/40 transition-all duration-300">
+                  <div className="w-20 h-20 bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-green-500/50">
+                    <TrendingUp className="w-10 h-10 text-white" />
                   </div>
-                  <div className="text-3xl font-bold text-green-600 dark:text-green-400 mb-1">40%</div>
-                  <h3 className="text-sm font-semibold text-foreground mb-1">Admin Time Reduced</h3>
-                  <p className="text-xs text-muted-foreground">Average operational savings</p>
-                </CardContent>
-              </Card>
+                  <Counter 
+                    end={40} 
+                    suffix="%" 
+                    className="text-5xl font-extrabold bg-gradient-to-r from-green-400 to-emerald-400 bg-clip-text text-transparent mb-3" 
+                  />
+                  <h3 className="text-lg font-bold text-white mb-2">Less Admin Work</h3>
+                  <p className="text-sm text-slate-400 leading-relaxed">
+                    Operational overhead slashed — teams focus on growth, not paperwork.
+                  </p>
+                </div>
+              </div>
             </AnimatedSection>
 
+            {/* Card 3: Faster Processing */}
             <AnimatedSection delay={0.4}>
-              <Card className="p-6 text-center bg-gradient-to-br from-purple-500/5 to-violet-500/5 border-purple-500/20 card-hover">
-                <CardContent className="p-0">
-                  <div className="w-14 h-14 bg-purple-500/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                    <TrendingUp className="w-7 h-7 text-purple-500" />
+              <div className="relative group">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-purple-500 to-violet-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-purple-500/20 rounded-2xl text-center hover:border-purple-500/40 transition-all duration-300">
+                  <div className="w-20 h-20 bg-gradient-to-br from-purple-500 to-violet-500 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-purple-500/50">
+                    <Zap className="w-10 h-10 text-white" />
                   </div>
-                  <div className="text-3xl font-bold text-purple-600 dark:text-purple-400 mb-1">3x</div>
-                  <h3 className="text-sm font-semibold text-foreground mb-1">Faster Processing</h3>
-                  <p className="text-xs text-muted-foreground">Document & workflow speed increase</p>
-                </CardContent>
-              </Card>
+                  <Counter 
+                    end={3} 
+                    suffix="x" 
+                    className="text-5xl font-extrabold bg-gradient-to-r from-purple-400 to-violet-400 bg-clip-text text-transparent mb-3" 
+                  />
+                  <h3 className="text-lg font-bold text-white mb-2">Faster Processing</h3>
+                  <p className="text-sm text-slate-400 leading-relaxed">
+                    Documents, cases, and workflows move three times quicker with AI-enhanced systems.
+                  </p>
+                </div>
+              </div>
             </AnimatedSection>
 
+            {/* Card 4: Client Satisfaction */}
             <AnimatedSection delay={0.5}>
-              <Card className="p-6 text-center bg-gradient-to-br from-orange-500/5 to-red-500/5 border-orange-500/20 card-hover">
-                <CardContent className="p-0">
-                  <div className="w-14 h-14 bg-orange-500/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                    <Star className="w-7 h-7 text-orange-500" />
+              <div className="relative group">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-orange-500 to-amber-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-orange-500/20 rounded-2xl text-center hover:border-orange-500/40 transition-all duration-300">
+                  <div className="w-20 h-20 bg-gradient-to-br from-orange-500 to-amber-500 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-orange-500/50">
+                    <Star className="w-10 h-10 text-white" />
                   </div>
-                  <div className="text-3xl font-bold text-orange-600 dark:text-orange-400 mb-1">98%</div>
-                  <h3 className="text-sm font-semibold text-foreground mb-1">Client Satisfaction</h3>
-                  <p className="text-xs text-muted-foreground">With AI-enhanced services</p>
-                </CardContent>
-              </Card>
+                  <Counter 
+                    end={98} 
+                    suffix="%" 
+                    className="text-5xl font-extrabold bg-gradient-to-r from-orange-400 to-amber-400 bg-clip-text text-transparent mb-3" 
+                  />
+                  <h3 className="text-lg font-bold text-white mb-2">Client Satisfaction</h3>
+                  <p className="text-sm text-slate-400 leading-relaxed">
+                    Nearly every client reports higher efficiency, happier staff, and smoother operations.
+                  </p>
+                </div>
+              </div>
             </AnimatedSection>
           </div>
         </div>
