@@ -1,0 +1,31 @@
+You are designing a professional consulting website for **Cogniva Systems**. 
+
+**Goal:** Position Cogniva as a premium AI consulting firm for all industries, not limited to law or real estate. The website should feel authoritative, futuristic, and client-focused.
+
+**Brand Positioning:**  
+- Headline: “Redesign Your Business for the AI Era”  
+- Subheadline: “From strategy to implementation, we help businesses future-proof operations with AI.”  
+- Tone: Bold, premium, authoritative, yet approachable.  
+- Audience: Any business owner, manager, or executive looking to adopt AI.  
+
+**Services (three-step core offer):**
+1. **AI Audit (Paid)** – We analyze current workflows, identify bottlenecks, assess AI readiness, and highlight opportunities.  
+2. **AI Solution Blueprint** – Deliver a roadmap of AI solutions, system integrations, and redesign recommendations.  
+3. **Implementation & Change Management** – Deploy workflows, private AI systems, train teams, and monitor adoption.  
+
+**Design Guidelines:**  
+- Color palette: Modern + futuristic (deep navy/charcoal base, accents of electric blue, neon green, or gradient purples).  
+- Fonts: Premium sans-serif (e.g. Inter, Poppins, or Neue Haas). Headlines bold, body clean.  
+- Layout: Sleek, minimal, grid-based. Rounded corners, subtle shadows, high contrast.  
+- Hero section: Bold H1, engaging subheadline, clear CTA button (“Book AI Audit” + secondary “Get AI Readiness Guide”).  
+- Add sections for: Services, Process, Case Studies, Testimonials, About Us, Contact.  
+- CTAs repeated throughout.  
+
+**Other Elements:**  
+- Replace industry-specific examples with general AI business redesign use-cases (e.g. intake automation, AI-powered client portals, predictive analytics, internal knowledge assistants).  
+- Add placeholder testimonials and mini-case tiles with outcomes (e.g., “Reduced admin time by 40%,” “Saved 500+ hours/year”).  
+- Contact form with Calendly integration option.  
+- Responsive on desktop + mobile.  
+
+**Overall Feel:**  
+Premium consulting firm, tech-forward but not overly technical. The site should immediately make businesses feel they’re speaking to a trusted advisor who can redesign their operations for the AI era. 
