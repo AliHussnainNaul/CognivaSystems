@@ -9,7 +9,6 @@ export default function Navigation() {
 
   const navItems = [
     { href: "/", label: "Home" },
-    { href: "/industries", label: "Industries" },
     { href: "/case-studies", label: "Case Studies" },
     { href: "/contact", label: "Contact" },
   ];
@@ -47,10 +46,10 @@ export default function Navigation() {
           <div className="hidden md:block">
             <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
               <span 
-                className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4 py-2 cursor-pointer button-hover glow-hover"
+                className="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4 py-2 cursor-pointer button-hover glow-hover"
                 data-testid="button-book-call"
               >
-                Book Free Call
+                Book AI Audit
               </span>
             </a>
           </div>
@@ -92,11 +91,11 @@ export default function Navigation() {
             ))}
             <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
               <span 
-                className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4 py-2 mx-3 mt-4 w-auto cursor-pointer button-hover glow-hover"
+                className="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4 py-2 mx-3 mt-4 w-auto cursor-pointer button-hover glow-hover"
                 onClick={() => setIsMobileMenuOpen(false)}
                 data-testid="button-mobile-book-call"
               >
-                Book Free Call
+                Book AI Audit
               </span>
             </a>
           </div>
