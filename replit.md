@@ -46,6 +46,7 @@ Preferred communication style: Simple, everyday language.
 - **Typography**: Inter font family for modern, clean appearance
 - **Components**: shadcn/ui component library with customized styling
 - **Responsive Design**: Mobile-first approach with Tailwind breakpoints
+- **3D Background**: Three.js-powered animated dotted surface for modern, futuristic feel
 
 # External Dependencies
 
@@ -59,6 +60,8 @@ Preferred communication style: Simple, everyday language.
 - **shadcn/ui**: Comprehensive component library built on Radix UI primitives
 - **Radix UI**: Accessible, unstyled UI primitives for consistent behavior
 - **Framer Motion**: Animation library for smooth transitions and interactions
+- **Three.js**: 3D graphics library for WebGL-powered animated backgrounds
+- **next-themes**: Theme management for dark/light mode support
 
 ## Backend Infrastructure
 - **Express.js**: Web framework for API endpoints and middleware

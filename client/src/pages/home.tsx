@@ -5,6 +5,7 @@ import { AnimatedSection, FadeIn } from "@/components/ui/animated-section";
 import { Head } from "@/components/Head";
 import TestimonialsSectionWrapper from "@/components/testimonials";
 import { CaseStudiesSection } from "@/components/case-studies-section";
+import { DottedSurface } from "@/components/ui/dotted-surface";
 import { Counter } from "@/components/ui/counter";
 import { 
   ArrowRight, 
@@ -32,6 +33,7 @@ import {
 export default function Home() {
   return (
     <div className="pt-16">
+      <DottedSurface />
       <Head 
         title="Cogniva Systems - Redesign Your Business for the AI Era | Premium AI Consulting"
         description="From strategy to implementation, we help businesses future-proof operations with AI. Expert AI consulting for workflow automation, client portals, and predictive analytics."
