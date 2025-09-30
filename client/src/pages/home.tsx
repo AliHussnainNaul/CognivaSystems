@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { AnimatedSection, FadeIn } from "@/components/ui/animated-section";
 import { Head } from "@/components/Head";
 import TestimonialsSectionWrapper from "@/components/testimonials";
+import { CaseStudiesSection } from "@/components/case-studies-section";
 import { Counter } from "@/components/ui/counter";
 import { 
   ArrowRight, 
@@ -403,6 +404,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Case Studies Section */}
+      <CaseStudiesSection />
 
       {/* Why Choose Cogniva Section */}
       <section className="py-20 bg-muted">

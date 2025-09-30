@@ -7,6 +7,19 @@ import { AnimatedSection, FadeIn } from "@/components/ui/animated-section";
 import { Head } from "@/components/Head";
 import { ArrowLeft, Clock, Building, Target, Lightbulb, TrendingUp, Quote } from "lucide-react";
 import type { CaseStudy } from "@shared/schema";
+import lawFirmImg from "@assets/stock_images/professional_law_fir_9edef162.jpg";
+import realEstateImg from "@assets/stock_images/modern_real_estate_o_9e27fdd5.jpg";
+import healthcareImg from "@assets/stock_images/healthcare_medical_c_7b1aa0d0.jpg";
+import financialImg from "@assets/stock_images/financial_services_a_9dfc89d2.jpg";
+import manufacturingImg from "@assets/stock_images/manufacturing_wareho_234ea0cb.jpg";
+
+const imageMap: Record<string, string> = {
+  'professional_law_fir_9edef162.jpg': lawFirmImg,
+  'modern_real_estate_o_9e27fdd5.jpg': realEstateImg,
+  'healthcare_medical_c_7b1aa0d0.jpg': healthcareImg,
+  'financial_services_a_9dfc89d2.jpg': financialImg,
+  'manufacturing_wareho_234ea0cb.jpg': manufacturingImg,
+};
 
 export default function CaseStudyDetail() {
   const [match, params] = useRoute("/case-studies/:slug");
@@ -129,11 +142,11 @@ export default function CaseStudyDetail() {
         </FadeIn>
 
         {/* Case Study Image */}
-        {caseStudy.imageUrl && (
+        {caseStudy.imageUrl && imageMap[caseStudy.imageUrl] && (
           <AnimatedSection delay={0.2}>
             <div className="mb-12">
               <img 
-                src={caseStudy.imageUrl} 
+                src={imageMap[caseStudy.imageUrl]} 
                 alt={caseStudy.title}
                 className="w-full h-64 md:h-96 object-cover rounded-lg shadow-lg"
               />
