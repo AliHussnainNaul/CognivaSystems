@@ -4,24 +4,24 @@
 @tailwind utilities;
 
 :root {
-  --background: hsl(0 0% 100%);
-  --foreground: hsl(216, 33%, 12%);
-  --card: hsl(0 0% 100%);
-  --card-foreground: hsl(216, 33%, 12%);
-  --popover: hsl(0 0% 100%);
-  --popover-foreground: hsl(216, 33%, 12%);
+  --background: hsl(216, 33%, 8%);
+  --foreground: hsl(0 0% 98%);
+  --card: hsl(216, 28%, 12%);
+  --card-foreground: hsl(0 0% 98%);
+  --popover: hsl(216, 28%, 12%);
+  --popover-foreground: hsl(0 0% 98%);
   --primary: hsl(210, 100%, 50%);
   --primary-foreground: hsl(0 0% 100%);
-  --secondary: hsl(210 40% 96%);
-  --secondary-foreground: hsl(216, 33%, 12%);
-  --muted: hsl(210 40% 96%);
-  --muted-foreground: hsl(215, 16%, 47%);
+  --secondary: hsl(216, 28%, 16%);
+  --secondary-foreground: hsl(0 0% 98%);
+  --muted: hsl(216, 28%, 16%);
+  --muted-foreground: hsl(215, 20%, 65%);
   --accent: hsl(142, 76%, 50%);
-  --accent-foreground: hsl(216, 33%, 12%);
+  --accent-foreground: hsl(0 0% 98%);
   --destructive: hsl(0 84.2% 60.2%);
   --destructive-foreground: hsl(0 0% 100%);
-  --border: hsl(214, 32%, 91%);
-  --input: hsl(214, 32%, 91%);
+  --border: hsl(216, 28%, 20%);
+  --input: hsl(216, 28%, 18%);
   --ring: hsl(210, 100%, 50%);
   --radius: 0.75rem;
   --font-sans: 'Inter', system-ui, sans-serif;
@@ -62,16 +62,16 @@
 
 @layer utilities {
   .gradient-bg {
-    background: linear-gradient(135deg, hsl(210 100% 50% / 0.05) 0%, hsl(142 76% 50% / 0.05) 100%);
+    background: linear-gradient(135deg, hsl(210 100% 50% / 0.08) 0%, hsl(142 76% 50% / 0.05) 100%);
   }
   
   .hero-gradient {
-    background: linear-gradient(135deg, hsl(0 0% 100%) 0%, hsl(210 100% 50% / 0.04) 50%, hsl(142 76% 50% / 0.02) 100%);
+    background: linear-gradient(135deg, hsl(216, 33%, 8%) 0%, hsl(210 100% 50% / 0.12) 50%, hsl(142 76% 50% / 0.06) 100%);
   }
   
   .glass-effect {
     backdrop-filter: blur(12px);
-    background: hsl(0 0% 100% / 0.85);
+    background: hsl(216, 28%, 12% / 0.85);
   }
   
   .animate-fade-in {
