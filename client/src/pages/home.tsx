@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { AnimatedSection, FadeIn } from "@/components/ui/animated-section";
 import { Head } from "@/components/Head";
-import { TestimonialsSection } from "@/components/testimonials";
+import TestimonialsSectionWrapper from "@/components/testimonials";
 import { 
   ArrowRight, 
   DollarSign, 
@@ -72,7 +72,7 @@ export default function Home() {
       </section>
 
       {/* Testimonials Section */}
-      <TestimonialsSection />
+      <TestimonialsSectionWrapper />
 
       {/* Our Services - Three-Step Core Offer */}
       <section className="py-20 bg-background">
