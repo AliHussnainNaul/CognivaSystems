@@ -528,10 +528,10 @@ export default function Home() {
           <AnimatedSection>
             <div className="text-center mb-16">
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-6">
-                Start Your AI Transformation
+                Start with a Free Discovery Call
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Choose the consultation that fits your needs. Both options include expert guidance from our AI transformation specialists.
+                Book a 30-minute consultation to explore AI opportunities for your business. No commitment required.
               </p>
             </div>
           </AnimatedSection>
