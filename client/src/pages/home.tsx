@@ -401,63 +401,128 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Choose Cogniva Section */}
-      <section className="py-20 bg-muted">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* Why Businesses Trust Cogniva Section */}
+      <section className="py-24 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 relative overflow-hidden">
+        {/* Futuristic Background Elements */}
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#0a0a0a_1px,transparent_1px),linear-gradient(to_bottom,#0a0a0a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)] opacity-20" />
+        <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl" />
+        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl" />
+        
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <AnimatedSection>
             <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-                Why Partner with Cogniva Systems
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 relative inline-block">
+                Why Businesses Trust Cogniva Systems
+                <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 rounded-full" />
               </h2>
-              <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                We're not just consultants—we're your trusted advisors for the AI transformation journey.
+              <p className="text-xl text-slate-300 max-w-3xl mx-auto mt-8">
+                We combine strategic insight, technical execution, and risk-aware delivery to help you thrive in the AI era.
               </p>
             </div>
           </AnimatedSection>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6 mb-12">
+            {/* Card 1: Accessible Expertise */}
+            <AnimatedSection delay={0.1}>
+              <div className="relative group h-full">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-blue-500/20 rounded-2xl h-full hover:border-blue-500/40 transition-all duration-300 hover:-translate-y-1">
+                  <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/50">
+                    <Brain className="w-8 h-8 text-white" />
+                  </div>
+                  <h3 className="text-xl font-bold text-white mb-4">Complex Made Simple</h3>
+                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                    We translate AI into clear business value. From the C-suite to frontline staff, we ensure every stakeholder understands the 'why' behind each solution—not just the technology itself.
+                  </p>
+                  <p className="text-xs text-blue-400 italic">10+ industries served, 1000+ hours of processes simplified</p>
+                </div>
+              </div>
+            </AnimatedSection>
+
+            {/* Card 2: Enterprise-Grade Security */}
             <AnimatedSection delay={0.2}>
-              <Card className="p-8 card-hover border border-border group">
-                <CardContent className="p-0">
-                  <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
-                    <Brain className="w-8 h-8 text-primary" />
+              <div className="relative group h-full">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-purple-500 to-violet-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-purple-500/20 rounded-2xl h-full hover:border-purple-500/40 transition-all duration-300 hover:-translate-y-1">
+                  <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-purple-500/50">
+                    <Shield className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-4">Tech-Forward Yet Accessible</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    We explain complex AI concepts in business terms, making technology approachable for every team member.
+                  <h3 className="text-xl font-bold text-white mb-4">Privacy and Compliance First</h3>
+                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                    Private deployments, encrypted pipelines, and compliance-first frameworks ensure your sensitive data stays protected. We design systems ready for audits and future regulations.
                   </p>
-                </CardContent>
-              </Card>
+                  <p className="text-xs text-purple-400 italic">Aligned with GDPR, SOC-2, and HIPAA standards</p>
+                </div>
+              </div>
             </AnimatedSection>
 
+            {/* Card 3: Rapid Implementation */}
+            <AnimatedSection delay={0.3}>
+              <div className="relative group h-full">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-green-500 to-emerald-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-green-500/20 rounded-2xl h-full hover:border-green-500/40 transition-all duration-300 hover:-translate-y-1">
+                  <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-green-500/50">
+                    <Zap className="w-8 h-8 text-white" />
+                  </div>
+                  <h3 className="text-xl font-bold text-white mb-4">Results in Weeks, Not Years</h3>
+                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                    Our proven framework delivers measurable quick wins within 30–45 days, while laying the foundation for long-term AI adoption.
+                  </p>
+                  <p className="text-xs text-green-400 italic">40% average admin reduction within 90 days</p>
+                </div>
+              </div>
+            </AnimatedSection>
+
+            {/* Card 4: Tailored Strategy */}
             <AnimatedSection delay={0.4}>
-              <Card className="p-8 card-hover border border-border group">
-                <CardContent className="p-0">
-                  <div className="w-16 h-16 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-accent/20 transition-colors">
-                    <Shield className="w-8 h-8 text-accent" />
+              <div className="relative group h-full">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-orange-500 to-amber-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-orange-500/20 rounded-2xl h-full hover:border-orange-500/40 transition-all duration-300 hover:-translate-y-1">
+                  <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-amber-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-orange-500/50">
+                    <Target className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-4">Enterprise-Grade Security</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Private AI systems, data encryption, and compliance-first approach protect your sensitive information.
+                  <h3 className="text-xl font-bold text-white mb-4">One Size Never Fits All</h3>
+                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                    We design AI solutions that fit your workflows—whether law, real estate, healthcare, or retail. Every redesign is customized to your business model and industry challenges.
                   </p>
-                </CardContent>
-              </Card>
+                  <p className="text-xs text-orange-400 italic">80% of clients expand engagement beyond the first project</p>
+                </div>
+              </div>
             </AnimatedSection>
 
-            <AnimatedSection delay={0.6}>
-              <Card className="p-8 card-hover border border-border group">
-                <CardContent className="p-0">
-                  <div className="w-16 h-16 bg-purple-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-purple-500/20 transition-colors">
-                    <Zap className="w-8 h-8 text-purple-500" />
+            {/* Card 5: End-to-End Partnership */}
+            <AnimatedSection delay={0.5}>
+              <div className="relative group h-full">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-teal-500 to-cyan-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-teal-500/20 rounded-2xl h-full hover:border-teal-500/40 transition-all duration-300 hover:-translate-y-1">
+                  <div className="w-16 h-16 bg-gradient-to-br from-teal-500 to-cyan-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-teal-500/50">
+                    <Rocket className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-4">Rapid Implementation</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    See results in weeks, not years. Our proven framework ensures fast deployment and quick wins.
+                  <h3 className="text-xl font-bold text-white mb-4">From Audit to Evolution</h3>
+                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                    We don't just deliver a report and disappear. From paid AI audits to redesign, build, and managed services, we're your long-term partner in navigating AI's evolution.
                   </p>
-                </CardContent>
-              </Card>
+                  <p className="text-xs text-teal-400 italic">95% client retention on ongoing retainers</p>
+                </div>
+              </div>
             </AnimatedSection>
           </div>
+
+          {/* CTA Button */}
+          <AnimatedSection delay={0.6}>
+            <div className="text-center">
+              <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
+                <span 
+                  className="inline-flex items-center justify-center rounded-lg text-lg font-semibold transition-all duration-300 bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white px-10 py-4 cursor-pointer shadow-lg shadow-blue-500/50 hover:shadow-blue-500/70 hover:-translate-y-1"
+                  data-testid="button-why-partner-cta"
+                >
+                  Book an AI Audit
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </span>
+              </a>
+              <p className="text-sm text-slate-400 mt-4">Discover how these principles apply to your business</p>
+            </div>
+          </AnimatedSection>
         </div>
       </section>
 
