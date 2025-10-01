@@ -7,6 +7,19 @@ import { AnimatedSection, FadeIn } from "@/components/ui/animated-section";
 import { Head } from "@/components/Head";
 import { ArrowRight, Clock, TrendingUp, CheckCircle, Building } from "lucide-react";
 import type { CaseStudy } from "@shared/schema";
+import lawFirmImg from "@assets/stock_images/professional_law_fir_9edef162.jpg";
+import realEstateImg from "@assets/stock_images/modern_real_estate_o_9e27fdd5.jpg";
+import healthcareImg from "@assets/stock_images/healthcare_medical_c_7b1aa0d0.jpg";
+import financialImg from "@assets/stock_images/financial_services_a_9dfc89d2.jpg";
+import manufacturingImg from "@assets/stock_images/manufacturing_wareho_234ea0cb.jpg";
+
+const imageMap: Record<string, string> = {
+  'professional_law_fir_9edef162.jpg': lawFirmImg,
+  'modern_real_estate_o_9e27fdd5.jpg': realEstateImg,
+  'healthcare_medical_c_7b1aa0d0.jpg': healthcareImg,
+  'financial_services_a_9dfc89d2.jpg': financialImg,
+  'manufacturing_wareho_234ea0cb.jpg': manufacturingImg,
+};
 
 export default function CaseStudies() {
   const { data: caseStudies = [], isLoading } = useQuery<CaseStudy[]>({
@@ -102,18 +115,15 @@ export default function CaseStudies() {
                           ? "bg-gradient-to-br from-blue-400/20 to-indigo-600/20" 
                           : "bg-gradient-to-br from-green-400/20 to-emerald-600/20"
                       }`}>
-                        {caseStudy.imageUrl ? (
+                        {caseStudy.imageUrl && imageMap[caseStudy.imageUrl] ? (
                           <img 
-                            src={caseStudy.imageUrl} 
+                            src={imageMap[caseStudy.imageUrl]} 
                             alt={caseStudy.title}
                             className="w-full h-full object-cover"
                           />
                         ) : (
                           <div className="flex items-center justify-center h-full">
                             <div className="text-center">
-                              <Building className={`w-16 h-16 mx-auto mb-4 ${
-                                caseStudy.industry === "Legal Services" ? "text-blue-500" : "text-green-500"
-                              }`} />
                               <div className="w-16 h-16 bg-primary/20 rounded-lg flex items-center justify-center mx-auto mb-4">
                                 <Building className="w-8 h-8 text-primary" />
                               </div>
