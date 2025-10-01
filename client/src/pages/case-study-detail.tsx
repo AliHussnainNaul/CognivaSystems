@@ -125,19 +125,6 @@ export default function CaseStudyDetail() {
             <p className="text-xl text-muted-foreground leading-relaxed mb-8" data-testid="case-study-summary">
               {caseStudy.summary}
             </p>
-
-            {caseStudy.technologies && caseStudy.technologies.length > 0 && (
-              <div className="mb-8">
-                <h3 className="text-sm font-semibold text-foreground mb-3">Technologies Used</h3>
-                <div className="flex flex-wrap gap-2">
-                  {caseStudy.technologies.map((tech) => (
-                    <Badge key={tech} variant="outline">
-                      {tech}
-                    </Badge>
-                  ))}
-                </div>
-              </div>
-            )}
           </div>
         </FadeIn>
 

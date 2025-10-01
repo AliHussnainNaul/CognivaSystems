@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer className="bg-foreground text-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid md:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-3 gap-8">
           {/* Company Info */}
           <div className="md:col-span-2">
             <div className="text-2xl font-bold text-primary mb-4">Cogniva</div>
@@ -39,34 +39,6 @@ export default function Footer() {
                 <Link href="/solutions">
                   <span className="hover:text-primary transition-colors cursor-pointer" data-testid="footer-custom-ai-agents">
                     Custom AI Agents
-                  </span>
-                </Link>
-              </li>
-            </ul>
-          </div>
-          
-          {/* Industries */}
-          <div>
-            <h4 className="font-semibold mb-4">Industries</h4>
-            <ul className="space-y-2 text-gray-300">
-              <li>
-                <Link href="/industries">
-                  <span className="hover:text-primary transition-colors cursor-pointer" data-testid="footer-law-firms">
-                    Law Firms
-                  </span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/industries">
-                  <span className="hover:text-primary transition-colors cursor-pointer" data-testid="footer-real-estate">
-                    Real Estate
-                  </span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/industries">
-                  <span className="hover:text-primary transition-colors cursor-pointer" data-testid="footer-retail-services">
-                    Retail & Services
                   </span>
                 </Link>
               </li>

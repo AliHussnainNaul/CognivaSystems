@@ -188,25 +188,6 @@ export default function CaseStudies() {
                             </div>
                           </div>
                         </div>
-
-                        {/* Technologies */}
-                        {caseStudy.technologies && caseStudy.technologies.length > 0 && (
-                          <div className="mb-4">
-                            <h4 className="text-sm font-semibold text-foreground mb-2">Technologies Used</h4>
-                            <div className="flex flex-wrap gap-1">
-                              {caseStudy.technologies.slice(0, 3).map((tech) => (
-                                <Badge key={tech} variant="outline" className="text-xs">
-                                  {tech}
-                                </Badge>
-                              ))}
-                              {caseStudy.technologies.length > 3 && (
-                                <Badge variant="outline" className="text-xs">
-                                  +{caseStudy.technologies.length - 3} more
-                                </Badge>
-                              )}
-                            </div>
-                          </div>
-                        )}
                       </div>
 
                       <Link href={`/case-studies/${caseStudy.slug}`}>
