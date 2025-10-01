@@ -213,7 +213,7 @@ export default function Home() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <AnimatedSection delay={0.2}>
-              <Card className="p-6 card-hover border border-border group">
+              <Card className="p-6 card-hover border border-border group h-full">
                 <CardContent className="p-0">
                   <div className="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-blue-500/20 transition-colors">
                     <Workflow className="w-6 h-6 text-blue-500" />
@@ -227,7 +227,7 @@ export default function Home() {
             </AnimatedSection>
 
             <AnimatedSection delay={0.3}>
-              <Card className="p-6 card-hover border border-border group">
+              <Card className="p-6 card-hover border border-border group h-full">
                 <CardContent className="p-0">
                   <div className="w-12 h-12 bg-purple-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-purple-500/20 transition-colors">
                     <Users className="w-6 h-6 text-purple-500" />
@@ -241,7 +241,7 @@ export default function Home() {
             </AnimatedSection>
 
             <AnimatedSection delay={0.4}>
-              <Card className="p-6 card-hover border border-border group">
+              <Card className="p-6 card-hover border border-border group h-full">
                 <CardContent className="p-0">
                   <div className="w-12 h-12 bg-green-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-green-500/20 transition-colors">
                     <BarChart3 className="w-6 h-6 text-green-500" />
@@ -255,7 +255,7 @@ export default function Home() {
             </AnimatedSection>
 
             <AnimatedSection delay={0.5}>
-              <Card className="p-6 card-hover border border-border group">
+              <Card className="p-6 card-hover border border-border group h-full">
                 <CardContent className="p-0">
                   <div className="w-12 h-12 bg-orange-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-orange-500/20 transition-colors">
                     <Database className="w-6 h-6 text-orange-500" />
@@ -269,7 +269,7 @@ export default function Home() {
             </AnimatedSection>
 
             <AnimatedSection delay={0.6}>
-              <Card className="p-6 card-hover border border-border group">
+              <Card className="p-6 card-hover border border-border group h-full">
                 <CardContent className="p-0">
                   <div className="w-12 h-12 bg-cyan-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-cyan-500/20 transition-colors">
                     <FileText className="w-6 h-6 text-cyan-500" />
@@ -283,7 +283,7 @@ export default function Home() {
             </AnimatedSection>
 
             <AnimatedSection delay={0.7}>
-              <Card className="p-6 card-hover border border-border group">
+              <Card className="p-6 card-hover border border-border group h-full">
                 <CardContent className="p-0">
                   <div className="w-12 h-12 bg-pink-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-pink-500/20 transition-colors">
                     <MessageSquare className="w-6 h-6 text-pink-500" />
@@ -316,9 +316,9 @@ export default function Home() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Card 1: Time Saved */}
             <AnimatedSection delay={0.2}>
-              <div className="relative group">
+              <div className="relative group h-full">
                 <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
-                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-blue-500/20 rounded-2xl text-center hover:border-blue-500/40 transition-all duration-300">
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-blue-500/20 rounded-2xl text-center hover:border-blue-500/40 transition-all duration-300 h-full flex flex-col">
                   <div className="w-20 h-20 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-blue-500/50">
                     <Clock className="w-10 h-10 text-white" />
                   </div>
@@ -337,9 +337,9 @@ export default function Home() {
 
             {/* Card 2: Admin Time Reduced */}
             <AnimatedSection delay={0.3}>
-              <div className="relative group">
+              <div className="relative group h-full">
                 <div className="absolute -inset-0.5 bg-gradient-to-r from-green-500 to-emerald-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
-                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-green-500/20 rounded-2xl text-center hover:border-green-500/40 transition-all duration-300">
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-green-500/20 rounded-2xl text-center hover:border-green-500/40 transition-all duration-300 h-full flex flex-col">
                   <div className="w-20 h-20 bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-green-500/50">
                     <TrendingUp className="w-10 h-10 text-white" />
                   </div>
@@ -358,9 +358,9 @@ export default function Home() {
 
             {/* Card 3: Faster Processing */}
             <AnimatedSection delay={0.4}>
-              <div className="relative group">
+              <div className="relative group h-full">
                 <div className="absolute -inset-0.5 bg-gradient-to-r from-purple-500 to-violet-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
-                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-purple-500/20 rounded-2xl text-center hover:border-purple-500/40 transition-all duration-300">
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-purple-500/20 rounded-2xl text-center hover:border-purple-500/40 transition-all duration-300 h-full flex flex-col">
                   <div className="w-20 h-20 bg-gradient-to-br from-purple-500 to-violet-500 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-purple-500/50">
                     <Zap className="w-10 h-10 text-white" />
                   </div>
@@ -379,9 +379,9 @@ export default function Home() {
 
             {/* Card 4: Client Satisfaction */}
             <AnimatedSection delay={0.5}>
-              <div className="relative group">
+              <div className="relative group h-full">
                 <div className="absolute -inset-0.5 bg-gradient-to-r from-orange-500 to-amber-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
-                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-orange-500/20 rounded-2xl text-center hover:border-orange-500/40 transition-all duration-300">
+                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-orange-500/20 rounded-2xl text-center hover:border-orange-500/40 transition-all duration-300 h-full flex flex-col">
                   <div className="w-20 h-20 bg-gradient-to-br from-orange-500 to-amber-500 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-orange-500/50">
                     <Star className="w-10 h-10 text-white" />
                   </div>
