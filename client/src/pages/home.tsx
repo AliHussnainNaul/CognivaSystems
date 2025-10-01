@@ -6,6 +6,7 @@ import { Head } from "@/components/Head";
 import TestimonialsSectionWrapper from "@/components/testimonials";
 import { DottedSurface } from "@/components/ui/dotted-surface";
 import { Counter } from "@/components/ui/counter";
+import PricingCards from "@/components/ui/pricing-component";
 import { 
   ArrowRight, 
   DollarSign, 
@@ -517,6 +518,26 @@ export default function Home() {
               </a>
               <p className="text-sm text-slate-400 mt-4">Discover how these principles apply to your business</p>
             </div>
+          </AnimatedSection>
+        </div>
+      </section>
+
+      {/* Pricing Section */}
+      <section className="py-24 bg-gradient-to-b from-background to-muted/30">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <AnimatedSection>
+            <div className="text-center mb-16">
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-6">
+                Start Your AI Transformation
+              </h2>
+              <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+                Choose the consultation that fits your needs. Both options include expert guidance from our AI transformation specialists.
+              </p>
+            </div>
+          </AnimatedSection>
+          
+          <AnimatedSection delay={0.2}>
+            <PricingCards />
           </AnimatedSection>
         </div>
       </section>
