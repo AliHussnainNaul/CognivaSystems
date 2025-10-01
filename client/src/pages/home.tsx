@@ -94,8 +94,8 @@ export default function Home() {
           <div className="grid md:grid-cols-3 gap-8">
             {/* Step 1: AI Audit */}
             <AnimatedSection delay={0.2}>
-              <Card className="p-8 card-hover border border-primary/30 bg-gradient-to-br from-primary/5 to-transparent">
-                <CardContent className="p-0">
+              <Card className="p-8 card-hover border border-primary/30 bg-gradient-to-br from-primary/5 to-transparent h-full">
+                <CardContent className="p-0 flex flex-col h-full">
                   <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
                     <Target className="w-8 h-8 text-primary" />
                   </div>
@@ -104,21 +104,21 @@ export default function Home() {
                   <p className="text-muted-foreground leading-relaxed mb-6">
                     We analyze your current workflows, identify bottlenecks, assess AI readiness, and highlight opportunities for transformation.
                   </p>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2 mt-auto">
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       Workflow & process analysis
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       Bottleneck identification
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       AI readiness assessment
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       Opportunity mapping
                     </li>
                   </ul>
@@ -128,31 +128,31 @@ export default function Home() {
             
             {/* Step 2: AI Solution Blueprint */}
             <AnimatedSection delay={0.4}>
-              <Card className="p-8 card-hover border border-accent/30 bg-gradient-to-br from-accent/5 to-transparent">
-                <CardContent className="p-0">
-                  <div className="w-16 h-16 bg-accent/10 rounded-lg flex items-center justify-center mb-6">
-                    <FileText className="w-8 h-8 text-accent" />
+              <Card className="p-8 card-hover border border-primary/30 bg-gradient-to-br from-primary/5 to-transparent h-full">
+                <CardContent className="p-0 flex flex-col h-full">
+                  <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                    <FileText className="w-8 h-8 text-primary" />
                   </div>
-                  <div className="text-sm font-bold text-accent mb-2">STEP 2</div>
+                  <div className="text-sm font-bold text-primary mb-2">STEP 2</div>
                   <h3 className="text-2xl font-bold text-foreground mb-4">AI Solution Blueprint</h3>
                   <p className="text-muted-foreground leading-relaxed mb-6">
                     Receive a comprehensive roadmap of AI solutions, system integrations, and redesign recommendations tailored to your business.
                   </p>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2 mt-auto">
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       Custom AI roadmap
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       System integration plan
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       ROI projections
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       Implementation timeline
                     </li>
                   </ul>
@@ -162,31 +162,31 @@ export default function Home() {
             
             {/* Step 3: Implementation & Change Management */}
             <AnimatedSection delay={0.6}>
-              <Card className="p-8 card-hover border border-purple-500/30 bg-gradient-to-br from-purple-500/5 to-transparent">
-                <CardContent className="p-0">
-                  <div className="w-16 h-16 bg-purple-500/10 rounded-lg flex items-center justify-center mb-6">
-                    <Rocket className="w-8 h-8 text-purple-500" />
+              <Card className="p-8 card-hover border border-primary/30 bg-gradient-to-br from-primary/5 to-transparent h-full">
+                <CardContent className="p-0 flex flex-col h-full">
+                  <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                    <Rocket className="w-8 h-8 text-primary" />
                   </div>
-                  <div className="text-sm font-bold text-purple-600 mb-2">STEP 3</div>
+                  <div className="text-sm font-bold text-primary mb-2">STEP 3</div>
                   <h3 className="text-2xl font-bold text-foreground mb-4">Implementation & Change Management</h3>
                   <p className="text-muted-foreground leading-relaxed mb-6">
                     Deploy workflows, set up private AI systems, train your teams, and monitor adoption to ensure lasting transformation.
                   </p>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2 mt-auto">
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       Workflow deployment
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       Private AI system setup
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       Team training & onboarding
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
-                      <CheckCircle className="w-4 h-4 text-accent mr-2 mt-0.5 flex-shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
                       Adoption monitoring
                     </li>
                   </ul>
@@ -402,20 +402,15 @@ export default function Home() {
       </section>
 
       {/* Why Businesses Trust Cogniva Section */}
-      <section className="py-24 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 relative overflow-hidden">
-        {/* Futuristic Background Elements */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#0a0a0a_1px,transparent_1px),linear-gradient(to_bottom,#0a0a0a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)] opacity-20" />
-        <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl" />
+      <section className="py-24 bg-white dark:bg-slate-950 relative overflow-hidden">
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <AnimatedSection>
             <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 relative inline-block">
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-6">
                 Why Businesses Trust Cogniva Systems
-                <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-green-500 rounded-full" />
               </h2>
-              <p className="text-xl text-slate-300 max-w-3xl mx-auto mt-8">
+              <p className="text-xl text-muted-foreground max-w-3xl mx-auto mt-8">
                 We combine strategic insight, technical execution, and risk-aware delivery to help you thrive in the AI era.
               </p>
             </div>
@@ -425,16 +420,16 @@ export default function Home() {
             {/* Card 1: Accessible Expertise */}
             <AnimatedSection delay={0.1}>
               <div className="relative group h-full">
-                <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
-                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-blue-500/20 rounded-2xl h-full hover:border-blue-500/40 transition-all duration-300 hover:-translate-y-1">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-500" />
+                <div className="relative p-8 bg-white dark:bg-slate-900 border-2 border-blue-500/30 rounded-2xl h-full hover:border-blue-500/50 transition-all duration-300 hover:-translate-y-1 shadow-lg">
                   <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/50">
                     <Brain className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-white mb-4">Complex Made Simple</h3>
-                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                  <h3 className="text-xl font-bold text-foreground mb-4">Complex Made Simple</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-6">
                     We translate AI into clear business value. From the C-suite to frontline staff, we ensure every stakeholder understands the 'why' behind each solution—not just the technology itself.
                   </p>
-                  <p className="text-xs text-blue-400 italic">10+ industries served, 1000+ hours of processes simplified</p>
+                  <p className="text-xs text-blue-600 dark:text-blue-400 italic font-medium">10+ industries served, 1000+ hours of processes simplified</p>
                 </div>
               </div>
             </AnimatedSection>
@@ -442,16 +437,16 @@ export default function Home() {
             {/* Card 2: Enterprise-Grade Security */}
             <AnimatedSection delay={0.2}>
               <div className="relative group h-full">
-                <div className="absolute -inset-0.5 bg-gradient-to-r from-purple-500 to-violet-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
-                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-purple-500/20 rounded-2xl h-full hover:border-purple-500/40 transition-all duration-300 hover:-translate-y-1">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-purple-500 to-violet-500 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-500" />
+                <div className="relative p-8 bg-white dark:bg-slate-900 border-2 border-purple-500/30 rounded-2xl h-full hover:border-purple-500/50 transition-all duration-300 hover:-translate-y-1 shadow-lg">
                   <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-purple-500/50">
                     <Shield className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-white mb-4">Privacy and Compliance First</h3>
-                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                  <h3 className="text-xl font-bold text-foreground mb-4">Privacy and Compliance First</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-6">
                     Private deployments, encrypted pipelines, and compliance-first frameworks ensure your sensitive data stays protected. We design systems ready for audits and future regulations.
                   </p>
-                  <p className="text-xs text-purple-400 italic">Aligned with GDPR, SOC-2, and HIPAA standards</p>
+                  <p className="text-xs text-purple-600 dark:text-purple-400 italic font-medium">Aligned with GDPR, SOC-2, and HIPAA standards</p>
                 </div>
               </div>
             </AnimatedSection>
@@ -459,16 +454,16 @@ export default function Home() {
             {/* Card 3: Rapid Implementation */}
             <AnimatedSection delay={0.3}>
               <div className="relative group h-full">
-                <div className="absolute -inset-0.5 bg-gradient-to-r from-green-500 to-emerald-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
-                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-green-500/20 rounded-2xl h-full hover:border-green-500/40 transition-all duration-300 hover:-translate-y-1">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-green-500 to-emerald-500 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-500" />
+                <div className="relative p-8 bg-white dark:bg-slate-900 border-2 border-green-500/30 rounded-2xl h-full hover:border-green-500/50 transition-all duration-300 hover:-translate-y-1 shadow-lg">
                   <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-green-500/50">
                     <Zap className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-white mb-4">Results in Weeks, Not Years</h3>
-                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                  <h3 className="text-xl font-bold text-foreground mb-4">Results in Weeks, Not Years</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-6">
                     Our proven framework delivers measurable quick wins within 30–45 days, while laying the foundation for long-term AI adoption.
                   </p>
-                  <p className="text-xs text-green-400 italic">40% average admin reduction within 90 days</p>
+                  <p className="text-xs text-green-600 dark:text-green-400 italic font-medium">40% average admin reduction within 90 days</p>
                 </div>
               </div>
             </AnimatedSection>
@@ -476,16 +471,16 @@ export default function Home() {
             {/* Card 4: Tailored Strategy */}
             <AnimatedSection delay={0.4}>
               <div className="relative group h-full">
-                <div className="absolute -inset-0.5 bg-gradient-to-r from-orange-500 to-amber-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
-                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-orange-500/20 rounded-2xl h-full hover:border-orange-500/40 transition-all duration-300 hover:-translate-y-1">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-orange-500 to-amber-500 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-500" />
+                <div className="relative p-8 bg-white dark:bg-slate-900 border-2 border-orange-500/30 rounded-2xl h-full hover:border-orange-500/50 transition-all duration-300 hover:-translate-y-1 shadow-lg">
                   <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-amber-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-orange-500/50">
                     <Target className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-white mb-4">One Size Never Fits All</h3>
-                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                  <h3 className="text-xl font-bold text-foreground mb-4">One Size Never Fits All</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-6">
                     We design AI solutions that fit your workflows—whether law, real estate, healthcare, or retail. Every redesign is customized to your business model and industry challenges.
                   </p>
-                  <p className="text-xs text-orange-400 italic">80% of clients expand engagement beyond the first project</p>
+                  <p className="text-xs text-orange-600 dark:text-orange-400 italic font-medium">80% of clients expand engagement beyond the first project</p>
                 </div>
               </div>
             </AnimatedSection>
@@ -493,16 +488,16 @@ export default function Home() {
             {/* Card 5: End-to-End Partnership */}
             <AnimatedSection delay={0.5}>
               <div className="relative group h-full">
-                <div className="absolute -inset-0.5 bg-gradient-to-r from-teal-500 to-cyan-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500" />
-                <div className="relative p-8 bg-slate-900/90 backdrop-blur-xl border border-teal-500/20 rounded-2xl h-full hover:border-teal-500/40 transition-all duration-300 hover:-translate-y-1">
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-teal-500 to-cyan-500 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-500" />
+                <div className="relative p-8 bg-white dark:bg-slate-900 border-2 border-teal-500/30 rounded-2xl h-full hover:border-teal-500/50 transition-all duration-300 hover:-translate-y-1 shadow-lg">
                   <div className="w-16 h-16 bg-gradient-to-br from-teal-500 to-cyan-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-teal-500/50">
                     <Rocket className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-white mb-4">From Audit to Evolution</h3>
-                  <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                  <h3 className="text-xl font-bold text-foreground mb-4">From Audit to Evolution</h3>
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-6">
                     We don't just deliver a report and disappear. From paid AI audits to redesign, build, and managed services, we're your long-term partner in navigating AI's evolution.
                   </p>
-                  <p className="text-xs text-teal-400 italic">95% client retention on ongoing retainers</p>
+                  <p className="text-xs text-teal-600 dark:text-teal-400 italic font-medium">95% client retention on ongoing retainers</p>
                 </div>
               </div>
             </AnimatedSection>
