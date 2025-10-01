@@ -94,7 +94,7 @@ export default function Home() {
           <div className="grid md:grid-cols-3 gap-8">
             {/* Step 1: AI Audit */}
             <AnimatedSection delay={0.2}>
-              <Card className="p-8 card-hover border border-primary/30 bg-gradient-to-br from-primary/5 to-transparent h-full">
+              <Card className="p-8 card-hover border-2 !border-primary/40 bg-gradient-to-br from-primary/5 to-transparent h-full shadow-md">
                 <CardContent className="p-0 flex flex-col h-full">
                   <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
                     <Target className="w-8 h-8 text-primary" />
@@ -128,7 +128,7 @@ export default function Home() {
             
             {/* Step 2: AI Solution Blueprint */}
             <AnimatedSection delay={0.4}>
-              <Card className="p-8 card-hover border border-primary/30 bg-gradient-to-br from-primary/5 to-transparent h-full">
+              <Card className="p-8 card-hover border-2 !border-primary/40 bg-gradient-to-br from-primary/5 to-transparent h-full shadow-md">
                 <CardContent className="p-0 flex flex-col h-full">
                   <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
                     <FileText className="w-8 h-8 text-primary" />
@@ -162,7 +162,7 @@ export default function Home() {
             
             {/* Step 3: Implementation & Change Management */}
             <AnimatedSection delay={0.6}>
-              <Card className="p-8 card-hover border border-primary/30 bg-gradient-to-br from-primary/5 to-transparent h-full">
+              <Card className="p-8 card-hover border-2 !border-primary/40 bg-gradient-to-br from-primary/5 to-transparent h-full shadow-md">
                 <CardContent className="p-0 flex flex-col h-full">
                   <div className="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
                     <Rocket className="w-8 h-8 text-primary" />
