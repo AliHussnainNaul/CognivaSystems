@@ -9,7 +9,7 @@ import { AnimatedSection } from "@/components/ui/animated-section";
 import { Head } from "@/components/Head";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
-import { Mail, MapPin, Clock, Calendar, Send } from "lucide-react";
+import { Mail, MapPin, Phone, Calendar, Send } from "lucide-react";
 import type { ContactFormData } from "@shared/schema";
 
 export default function Contact() {
@@ -60,17 +60,17 @@ export default function Contact() {
     {
       icon: Mail,
       title: "Email",
-      value: "hello@cogniva.com"
+      value: "ali@cognivasystems.com"
     },
     {
       icon: MapPin,
       title: "Location",
-      value: "Florida, USA"
+      value: "7901 4TH ST N STE 25345, ST PETERSBURG, FL 33702"
     },
     {
-      icon: Clock,
-      title: "Response Time",
-      value: "Within 24 hours"
+      icon: Phone,
+      title: "Phone",
+      value: "+1 954-386-0090"
     }
   ];
 
