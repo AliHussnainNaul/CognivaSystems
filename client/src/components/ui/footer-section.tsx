@@ -69,7 +69,6 @@ function Footerdemo() {
             <address className="space-y-2 text-sm not-italic">
               <p data-testid="text-contact-tagline">AI Transformation Experts</p>
               <p data-testid="text-contact-description">Helping Businesses Redesign for the AI Era</p>
-              <p data-testid="text-contact-email">Email: hello@cogniva.ai</p>
             </address>
           </div>
           <div className="relative">
