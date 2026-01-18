@@ -18,7 +18,7 @@ function Footerdemo() {
           <div className="relative">
             <h2 className="mb-4 text-3xl font-bold tracking-tight" data-testid="text-footer-heading">Stay Connected</h2>
             <p className="mb-6 text-muted-foreground" data-testid="text-newsletter-description">
-              Join our newsletter for the latest updates on AI transformation.
+              Join our newsletter for the latest updates on AI for law firms.
             </p>
             <form className="relative">
               <Input
@@ -67,8 +67,8 @@ function Footerdemo() {
           <div>
             <h3 className="mb-4 text-lg font-semibold" data-testid="text-contact-heading">Contact Us</h3>
             <address className="space-y-2 text-sm not-italic">
-              <p data-testid="text-contact-tagline">AI Transformation Experts</p>
-              <p data-testid="text-contact-description">Helping Businesses Redesign for the AI Era</p>
+              <p data-testid="text-contact-tagline">Legal AI Specialists</p>
+              <p data-testid="text-contact-description">Helping Law Firms Thrive in the AI Era</p>
             </address>
           </div>
           <div className="relative">

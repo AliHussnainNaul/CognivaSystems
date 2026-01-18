@@ -77,11 +77,11 @@ export default function Contact() {
   return (
     <div className="pt-16">
       <Head 
-        title="Contact Cogniva - Get Your Free AI Consultation | AI Consulting"
-        description="Ready to transform your business with AI? Contact Cogniva for a free consultation. Get expert AI automation and infrastructure solutions tailored to your business needs."
-        keywords="Contact AI Consultant, Free AI Consultation, AI Business Solutions, Book AI Discovery Call"
-        ogTitle="Contact Cogniva - Free AI Consultation"
-        ogUrl="https://cogniva.com/contact"
+        title="Contact Cogniva - Free Legal AI Consultation | AI for Law Firms"
+        description="Ready to transform your law firm with AI? Contact Cogniva for a free consultation. Get expert legal AI automation solutions tailored to your practice."
+        keywords="Contact Legal AI Consultant, Free Law Firm AI Consultation, Legal Technology Solutions, Book Legal AI Discovery Call"
+        ogTitle="Contact Cogniva - Free Legal AI Consultation"
+        ogUrl="https://cognivasystems.com/contact"
       />
       <section className="gradient-bg py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -91,7 +91,7 @@ export default function Contact() {
                 Get Started Today
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Ready to transform your business with AI? Let's discuss your specific needs and create a custom solution.
+                Ready to transform your law firm with AI? Let's discuss your specific needs and create a custom solution for your practice.
               </p>
             </div>
           </AnimatedSection>
@@ -177,7 +177,7 @@ export default function Contact() {
                 <CardContent className="p-0">
                   <h2 className="text-2xl font-bold text-foreground mb-6">Schedule a Call</h2>
                   <p className="text-muted-foreground mb-6">
-                    Prefer to talk directly? Schedule a free 30-minute consultation to discuss your AI automation needs.
+                    Prefer to talk directly? Schedule a free 30-minute consultation to discuss your law firm's AI automation needs.
                   </p>
                   
                   {/* Calendly Embed */}

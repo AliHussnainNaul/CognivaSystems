@@ -30,10 +30,10 @@ export default function CaseStudies() {
     return (
       <div className="pt-16">
         <Head 
-          title="Case Studies - Cogniva | Real AI Implementation Success Stories"
-          description="Explore real-world AI implementation case studies with measurable results. See how businesses across industries achieved ROI with Cogniva's AI solutions."
-          keywords="AI Case Studies, AI Implementation, AI ROI, Business AI Success Stories, AI Transformation"
-          ogUrl="https://cogniva.com/case-studies"
+          title="Case Studies - Cogniva | Legal AI Success Stories for Law Firms"
+          description="Explore real-world legal AI implementation case studies with measurable results. See how law firms achieved ROI with Cogniva's AI solutions."
+          keywords="Legal AI Case Studies, Law Firm AI Implementation, Legal Technology ROI, Law Firm AI Success Stories"
+          ogUrl="https://cognivasystems.com/case-studies"
         />
         
         <section className="py-20 bg-background">
@@ -43,7 +43,7 @@ export default function CaseStudies() {
                 Case Studies
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Real results from real businesses
+                Real results from real law firms
               </p>
             </div>
             
@@ -71,10 +71,10 @@ export default function CaseStudies() {
   return (
     <div className="pt-16">
       <Head 
-        title="Case Studies - Cogniva | Real AI Implementation Success Stories"
-        description="Explore real-world AI implementation case studies with measurable results. See how businesses across industries achieved ROI with Cogniva's AI solutions."
-        keywords="AI Case Studies, AI Implementation, AI ROI, Business AI Success Stories, AI Transformation"
-        ogUrl="https://cogniva.com/case-studies"
+        title="Case Studies - Cogniva | Legal AI Success Stories for Law Firms"
+        description="Explore real-world legal AI implementation case studies with measurable results. See how law firms achieved ROI with Cogniva's AI solutions."
+        keywords="Legal AI Case Studies, Law Firm AI Implementation, Legal Technology ROI, Law Firm AI Success Stories"
+        ogUrl="https://cognivasystems.com/case-studies"
       />
       
       {/* Hero Section */}
@@ -86,7 +86,7 @@ export default function CaseStudies() {
                 Case Studies
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Real results from real businesses. See how companies across industries have transformed their operations with AI automation and achieved measurable ROI.
+                Real results from real law firms. See how legal practices have transformed their operations with AI automation and achieved measurable ROI.
               </p>
             </div>
           </FadeIn>
@@ -212,14 +212,14 @@ export default function CaseStudies() {
             <Card className="p-12 bg-primary/5 border-primary/20 text-center">
               <CardContent className="p-0">
                 <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
-                  Ready to Create Your Own Success Story?
+                  Ready to Transform Your Law Firm?
                 </h2>
                 <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
-                  Join the growing number of businesses transforming their operations with AI. Let's discuss how we can help you achieve similar results.
+                  Join the growing number of law firms transforming their practice with AI. Let's discuss how we can help you achieve similar results.
                 </p>
                 <Link href="/contact">
                   <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg" data-testid="button-discuss-project">
-                    Discuss Your Project
+                    Discuss Your Firm's Needs
                     <ArrowRight className="w-5 h-5 ml-2" />
                   </Button>
                 </Link>

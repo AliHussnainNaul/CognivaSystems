@@ -426,11 +426,11 @@ export default function Home() {
                   <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/50">
                     <Brain className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-4">Complex Made Simple</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-4">Legal AI Made Simple</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-                    We translate AI into clear business value. From the C-suite to frontline staff, we ensure every stakeholder understands the 'why' behind each solution—not just the technology itself.
+                    We translate AI into clear value for law firms. From partners to paralegals, we ensure every team member understands how AI improves their daily work.
                   </p>
-                  <p className="text-xs text-blue-600 dark:text-blue-400 italic font-medium">10+ industries served, 1000+ hours of processes simplified</p>
+                  <p className="text-xs text-blue-600 dark:text-blue-400 italic font-medium">Specializing in legal practices of all sizes</p>
                 </div>
               </div>
             </AnimatedSection>
@@ -443,11 +443,11 @@ export default function Home() {
                   <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-purple-500/50">
                     <Shield className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-4">Privacy and Compliance First</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-4">Attorney-Client Privilege Protected</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-                    Private deployments, encrypted pipelines, and compliance-first frameworks ensure your sensitive data stays protected. We design systems ready for audits and future regulations.
+                    Private deployments and encrypted pipelines protect privileged communications. We design systems that meet bar association ethics requirements and data security standards.
                   </p>
-                  <p className="text-xs text-purple-600 dark:text-purple-400 italic font-medium">Aligned with GDPR, SOC-2, and HIPAA standards</p>
+                  <p className="text-xs text-purple-600 dark:text-purple-400 italic font-medium">Compliant with ABA ethics rules and state bar requirements</p>
                 </div>
               </div>
             </AnimatedSection>
@@ -477,11 +477,11 @@ export default function Home() {
                   <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-amber-500 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-orange-500/50">
                     <Target className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-4">One Size Never Fits All</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-4">Tailored to Your Practice</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-                    We design AI solutions that fit your workflows—whether law, real estate, healthcare, or retail. Every redesign is customized to your business model and industry challenges.
+                    We design AI solutions for your specific practice areas—litigation, corporate, family law, immigration, or any specialty. Every solution fits your firm's unique workflows.
                   </p>
-                  <p className="text-xs text-orange-600 dark:text-orange-400 italic font-medium">80% of clients expand engagement beyond the first project</p>
+                  <p className="text-xs text-orange-600 dark:text-orange-400 italic font-medium">80% of firms expand AI across practice areas</p>
                 </div>
               </div>
             </AnimatedSection>
@@ -512,11 +512,11 @@ export default function Home() {
                   className="inline-flex items-center justify-center rounded-lg text-lg font-semibold transition-all duration-300 bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white px-10 py-4 cursor-pointer shadow-lg shadow-blue-500/50 hover:shadow-blue-500/70 hover:-translate-y-1"
                   data-testid="button-why-partner-cta"
                 >
-                  Book an AI Audit
+                  Book a Legal AI Audit
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </span>
               </a>
-              <p className="text-sm text-slate-400 mt-4">Discover how these principles apply to your business</p>
+              <p className="text-sm text-slate-400 mt-4">Discover how AI can transform your law firm</p>
             </div>
           </AnimatedSection>
         </div>
@@ -531,7 +531,7 @@ export default function Home() {
                 Start with a Free Discovery Call
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Book a 30-minute consultation to explore AI opportunities for your business. No commitment required.
+                Book a 30-minute consultation to explore AI opportunities for your law firm. No commitment required.
               </p>
             </div>
           </AnimatedSection>
@@ -549,11 +549,11 @@ export default function Home() {
             <Card className="p-12 bg-primary/5 border-primary/20 text-center">
               <CardContent className="p-0">
                 <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-                  Ready to Redesign Your Business?
+                  Ready to Modernize Your Law Firm?
                 </h2>
                 <p className="text-xl text-muted-foreground mb-10 max-w-3xl mx-auto">
-                  Join forward-thinking businesses that are already transforming their operations for the AI era. 
-                  Start with a comprehensive AI audit.
+                  Join forward-thinking law firms that are already transforming their practice for the AI era. 
+                  Start with a comprehensive legal AI audit.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                   <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
@@ -561,7 +561,7 @@ export default function Home() {
                       className="inline-flex items-center justify-center rounded-lg text-lg font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground px-12 py-4 cursor-pointer button-hover glow-hover"
                       data-testid="button-final-cta"
                     >
-                      Book AI Audit
+                      Book Legal AI Audit
                       <ArrowRight className="ml-2 h-5 w-5" />
                     </span>
                   </a>
