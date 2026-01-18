@@ -175,9 +175,9 @@ export default function Contact() {
             <AnimatedSection delay={0.2}>
               <Card className="p-8 border border-border">
                 <CardContent className="p-0">
-                  <h2 className="text-2xl font-bold text-foreground mb-6">Schedule a Call</h2>
+                  <h2 className="text-2xl font-bold text-foreground mb-6">Book a Legal AI Strategy Call</h2>
                   <p className="text-muted-foreground mb-6">
-                    Prefer to talk directly? Schedule a free 30-minute consultation to discuss your law firm's AI automation needs.
+                    Prefer to talk directly? Schedule a free 30-minute consultation to discuss AI training or automation for your law firm.
                   </p>
                   
                   {/* Calendly Embed */}

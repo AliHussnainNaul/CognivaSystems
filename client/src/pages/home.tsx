@@ -46,11 +46,11 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
           <FadeIn className="text-center">
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 leading-tight">
-              Redesign Your Law Firm<br />
-              <span className="text-primary text-glow">for the AI Era</span>
+              AI Solutions for<br />
+              <span className="text-primary text-glow">Lawyers & Law Firms</span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground mb-10 max-w-3xl mx-auto leading-relaxed">
-              From case intake to document review, we help law firms automate workflows and deliver better client outcomes.
+              Empower your practice with AI-powered training and automation, designed specifically for legal professionals.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
@@ -58,20 +58,120 @@ export default function Home() {
                   className="inline-flex items-center justify-center rounded-lg text-lg font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 cursor-pointer button-hover glow-hover"
                   data-testid="button-hero-cta"
                 >
-                  Book Legal AI Audit
+                  Book Free Consultation
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </span>
               </a>
-              <Link href="/contact">
+              <Link href="/services/training">
                 <span 
                   className="inline-flex items-center justify-center rounded-lg text-lg font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-secondary text-secondary-foreground hover:bg-secondary/80 px-8 py-4 cursor-pointer"
                   data-testid="button-hero-secondary"
                 >
-                  Get Law Firm AI Guide
+                  View Training Programs
                 </span>
               </Link>
             </div>
           </FadeIn>
+        </div>
+      </section>
+
+      {/* Two Core Services Overview */}
+      <section className="py-20 bg-background">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <AnimatedSection>
+            <div className="text-center mb-16">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
+                Two Ways We Help Law Firms
+              </h2>
+              <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+                Whether you need to upskill your team or automate your practice, we have you covered.
+              </p>
+            </div>
+          </AnimatedSection>
+          
+          <div className="grid md:grid-cols-2 gap-8">
+            {/* AI Training for Lawyers */}
+            <AnimatedSection delay={0.2}>
+              <Card className="p-8 card-hover border-2 !border-blue-500/40 bg-gradient-to-br from-blue-500/5 to-transparent h-full shadow-md">
+                <CardContent className="p-0 flex flex-col h-full">
+                  <div className="w-16 h-16 bg-blue-500/10 rounded-lg flex items-center justify-center mb-6">
+                    <Users className="w-8 h-8 text-blue-500" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-foreground mb-4">AI Training for Lawyers</h3>
+                  <p className="text-muted-foreground leading-relaxed mb-6">
+                    Master ChatGPT, legal research tools, drafting assistance, and ethical use of AI. Our courses are designed specifically for legal professionals.
+                  </p>
+                  <ul className="space-y-2 mb-6">
+                    <li className="flex items-start text-sm text-muted-foreground">
+                      <CheckCircle className="w-4 h-4 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
+                      Generative AI fundamentals for attorneys
+                    </li>
+                    <li className="flex items-start text-sm text-muted-foreground">
+                      <CheckCircle className="w-4 h-4 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
+                      Legal drafting & review with AI tools
+                    </li>
+                    <li className="flex items-start text-sm text-muted-foreground">
+                      <CheckCircle className="w-4 h-4 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
+                      Ethics, privacy & confidentiality compliance
+                    </li>
+                    <li className="flex items-start text-sm text-muted-foreground">
+                      <CheckCircle className="w-4 h-4 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
+                      Hands-on workshops & CPD credits
+                    </li>
+                  </ul>
+                  <div className="mt-auto">
+                    <Link href="/services/training">
+                      <span className="inline-flex items-center text-blue-500 font-medium hover:text-blue-600 cursor-pointer">
+                        Explore Training Programs
+                        <ArrowRight className="ml-2 h-4 w-4" />
+                      </span>
+                    </Link>
+                  </div>
+                </CardContent>
+              </Card>
+            </AnimatedSection>
+
+            {/* Law Firm Automation */}
+            <AnimatedSection delay={0.3}>
+              <Card className="p-8 card-hover border-2 !border-purple-500/40 bg-gradient-to-br from-purple-500/5 to-transparent h-full shadow-md">
+                <CardContent className="p-0 flex flex-col h-full">
+                  <div className="w-16 h-16 bg-purple-500/10 rounded-lg flex items-center justify-center mb-6">
+                    <Settings className="w-8 h-8 text-purple-500" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-foreground mb-4">Law Firm Automation</h3>
+                  <p className="text-muted-foreground leading-relaxed mb-6">
+                    Custom AI systems for your firm—knowledge bases, document automation, intake chatbots, contract analysis and case management integrations.
+                  </p>
+                  <ul className="space-y-2 mb-6">
+                    <li className="flex items-start text-sm text-muted-foreground">
+                      <CheckCircle className="w-4 h-4 text-purple-500 mr-2 mt-0.5 flex-shrink-0" />
+                      Private GPT trained on your firm's documents
+                    </li>
+                    <li className="flex items-start text-sm text-muted-foreground">
+                      <CheckCircle className="w-4 h-4 text-purple-500 mr-2 mt-0.5 flex-shrink-0" />
+                      Document drafting & review automation
+                    </li>
+                    <li className="flex items-start text-sm text-muted-foreground">
+                      <CheckCircle className="w-4 h-4 text-purple-500 mr-2 mt-0.5 flex-shrink-0" />
+                      Client intake & scheduling chatbots
+                    </li>
+                    <li className="flex items-start text-sm text-muted-foreground">
+                      <CheckCircle className="w-4 h-4 text-purple-500 mr-2 mt-0.5 flex-shrink-0" />
+                      Case & compliance dashboards
+                    </li>
+                  </ul>
+                  <div className="mt-auto">
+                    <Link href="/services/automation">
+                      <span className="inline-flex items-center text-purple-500 font-medium hover:text-purple-600 cursor-pointer">
+                        Explore Automation Solutions
+                        <ArrowRight className="ml-2 h-4 w-4" />
+                      </span>
+                    </Link>
+                  </div>
+                </CardContent>
+              </Card>
+            </AnimatedSection>
+          </div>
         </div>
       </section>
 

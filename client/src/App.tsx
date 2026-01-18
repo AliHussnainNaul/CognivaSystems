@@ -9,6 +9,8 @@ import Home from "@/pages/home";
 import Contact from "@/pages/contact";
 import CaseStudies from "@/pages/case-studies";
 import CaseStudyDetail from "@/pages/case-study-detail";
+import TrainingServices from "@/pages/services/training";
+import AutomationServices from "@/pages/services/automation";
 import Navigation from "@/components/layout/Navigation";
 import Footer from "@/components/layout/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -20,6 +22,8 @@ function Router() {
       <Navigation />
       <Switch>
         <Route path="/" component={Home} />
+        <Route path="/services/training" component={TrainingServices} />
+        <Route path="/services/automation" component={AutomationServices} />
         <Route path="/case-studies" component={CaseStudies} />
         <Route path="/case-studies/:slug" component={CaseStudyDetail} />
         <Route path="/contact" component={Contact} />

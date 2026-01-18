@@ -1,16 +1,37 @@
 # Overview
 
-Cogniva Systems is a modern AI consulting company website built as a full-stack React application. The project provides a professional corporate presence specifically targeting lawyers and law firms, showcasing legal AI automation, document processing, and practice management solutions. The website features a clean, premium design with modern animations and a comprehensive contact system for lead generation.
+Cogniva Systems is a modern AI consulting company website built as a full-stack React application. The project provides a professional corporate presence specifically targeting lawyers and law firms, with two core service offerings: AI Training for Lawyers and Law Firm Automation Solutions.
 
 ## Target Audience
 - Law firms of all sizes (solo practitioners to large firms)
 - Attorneys across all practice areas (litigation, corporate, family law, immigration, etc.)
 - Legal operations teams seeking AI modernization
 
+## Core Services
+1. **AI Training for Lawyers** - Education and training so legal professionals understand how to use AI tools ethically and effectively
+   - Self-paced online courses
+   - Live workshops with CPD credits
+   - Firm-wide custom training programs
+   - Route: /services/training
+
+2. **Law Firm Automation Solutions** - Custom AI systems for law firms
+   - Document automation (contracts, pleadings, letters)
+   - Private GPT knowledge bases trained on firm documents
+   - Client intake and scheduling chatbots
+   - Case and compliance dashboards
+   - Route: /services/automation
+
 ## Key Messaging
-- Hero: "Redesign Your Law Firm for the AI Era"
+- Hero: "AI Solutions for Lawyers & Law Firms"
 - Tagline: "Legal AI Specialists - Helping Law Firms Thrive in the AI Era"
 - Focus on attorney-client privilege protection, bar ethics compliance, and legal-specific AI solutions
+
+## Site Structure
+- / (Home) - Hero, two-column services overview, process steps, use cases, testimonials, trust factors
+- /services/training - AI Training for Lawyers page
+- /services/automation - Law Firm Automation Solutions page
+- /case-studies - Law firm case studies (training and automation examples)
+- /contact - Contact form and booking
 
 # User Preferences
 

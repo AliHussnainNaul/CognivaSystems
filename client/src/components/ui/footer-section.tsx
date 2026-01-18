@@ -18,7 +18,7 @@ function Footerdemo() {
           <div className="relative">
             <h2 className="mb-4 text-3xl font-bold tracking-tight" data-testid="text-footer-heading">Stay Connected</h2>
             <p className="mb-6 text-muted-foreground" data-testid="text-newsletter-description">
-              Join our newsletter for the latest updates on AI for law firms.
+              Join Legal AI Insights for the latest updates on AI for law firms.
             </p>
             <form className="relative">
               <Input
@@ -47,14 +47,19 @@ function Footerdemo() {
                   Home
                 </span>
               </Link>
+              <Link href="/services/training">
+                <span className="block transition-colors hover:text-primary cursor-pointer" data-testid="link-training">
+                  Training
+                </span>
+              </Link>
+              <Link href="/services/automation">
+                <span className="block transition-colors hover:text-primary cursor-pointer" data-testid="link-automation">
+                  Automation
+                </span>
+              </Link>
               <Link href="/case-studies">
                 <span className="block transition-colors hover:text-primary cursor-pointer" data-testid="link-case-studies">
                   Case Studies
-                </span>
-              </Link>
-              <Link href="/">
-                <span className="block transition-colors hover:text-primary cursor-pointer" data-testid="link-solutions">
-                  Solutions
                 </span>
               </Link>
               <Link href="/contact">

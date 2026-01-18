@@ -9,6 +9,8 @@ export default function Navigation() {
 
   const navItems = [
     { href: "/", label: "Home" },
+    { href: "/services/training", label: "Training" },
+    { href: "/services/automation", label: "Automation" },
     { href: "/case-studies", label: "Case Studies" },
     { href: "/contact", label: "Contact" },
   ];
@@ -49,7 +51,7 @@ export default function Navigation() {
                 className="inline-flex items-center justify-center rounded-lg text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground h-10 px-4 py-2 cursor-pointer button-hover glow-hover"
                 data-testid="button-book-call"
               >
-                Book AI Audit
+                Free Consultation
               </span>
             </a>
           </div>
@@ -95,7 +97,7 @@ export default function Navigation() {
                 onClick={() => setIsMobileMenuOpen(false)}
                 data-testid="button-mobile-book-call"
               >
-                Book AI Audit
+                Free Consultation
               </span>
             </a>
           </div>
