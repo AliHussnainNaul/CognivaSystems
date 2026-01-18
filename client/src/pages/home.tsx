@@ -665,12 +665,12 @@ export default function Home() {
                       <ArrowRight className="ml-2 h-5 w-5" />
                     </span>
                   </a>
-                  <Link href="/case-studies">
+                  <Link href="/services/training">
                     <span 
                       className="inline-flex items-center justify-center rounded-lg text-lg font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-secondary text-secondary-foreground hover:bg-secondary/80 px-8 py-4 cursor-pointer"
                       data-testid="button-secondary-cta"
                     >
-                      View Case Studies
+                      Explore Training Programs
                       <ArrowRight className="ml-2 h-5 w-5" />
                     </span>
                   </Link>

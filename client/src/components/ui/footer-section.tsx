@@ -57,11 +57,6 @@ function Footerdemo() {
                   Automation
                 </span>
               </Link>
-              <Link href="/case-studies">
-                <span className="block transition-colors hover:text-primary cursor-pointer" data-testid="link-case-studies">
-                  Case Studies
-                </span>
-              </Link>
               <Link href="/contact">
                 <span className="block transition-colors hover:text-primary cursor-pointer" data-testid="link-contact">
                   Contact

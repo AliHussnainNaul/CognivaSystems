@@ -11,7 +11,6 @@ export default function Navigation() {
     { href: "/", label: "Home" },
     { href: "/services/training", label: "Training" },
     { href: "/services/automation", label: "Automation" },
-    { href: "/case-studies", label: "Case Studies" },
     { href: "/contact", label: "Contact" },
   ];
 

@@ -7,8 +7,6 @@ import { ThemeProvider } from "next-themes";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import Contact from "@/pages/contact";
-import CaseStudies from "@/pages/case-studies";
-import CaseStudyDetail from "@/pages/case-study-detail";
 import TrainingServices from "@/pages/services/training";
 import AutomationServices from "@/pages/services/automation";
 import Navigation from "@/components/layout/Navigation";
@@ -24,8 +22,6 @@ function Router() {
         <Route path="/" component={Home} />
         <Route path="/services/training" component={TrainingServices} />
         <Route path="/services/automation" component={AutomationServices} />
-        <Route path="/case-studies" component={CaseStudies} />
-        <Route path="/case-studies/:slug" component={CaseStudyDetail} />
         <Route path="/contact" component={Contact} />
         <Route component={NotFound} />
       </Switch>
@@ -37,7 +33,7 @@ function Router() {
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
+      <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
         <TooltipProvider>
           <Toaster />
           <Router />

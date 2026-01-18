@@ -30,7 +30,6 @@ Cogniva Systems is a modern AI consulting company website built as a full-stack 
 - / (Home) - Hero, two-column services overview, process steps, use cases, testimonials, trust factors
 - /services/training - AI Training for Lawyers page
 - /services/automation - Law Firm Automation Solutions page
-- /case-studies - Law firm case studies (training and automation examples)
 - /contact - Contact form and booking
 
 # User Preferences
@@ -72,12 +71,13 @@ Preferred communication style: Simple, everyday language.
 - **Data Flow**: Type-safe data flow from frontend forms to backend storage
 
 ## UI/UX Design System
-- **Design Language**: Professional corporate aesthetic inspired by consulting firms
-- **Color Scheme**: Neutral base with electric blue (#0046FF) accent color
+- **Design Language**: Dark & modern aesthetic with bold, futuristic feel
+- **Color Scheme**: Dark backgrounds (deep navy/slate) with cyan accent color (hsl 190, 95%, 50%)
 - **Typography**: Inter font family for modern, clean appearance
-- **Components**: shadcn/ui component library with customized styling
+- **Components**: shadcn/ui component library with customized dark styling
 - **Responsive Design**: Mobile-first approach with Tailwind breakpoints
 - **3D Background**: Three.js-powered animated dotted surface for modern, futuristic feel
+- **Theme**: Dark theme by default with cyan glow effects and gradients
 
 # External Dependencies
 
