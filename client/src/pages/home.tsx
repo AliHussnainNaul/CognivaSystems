@@ -35,9 +35,9 @@ export default function Home() {
     <div className="pt-16">
       <DottedSurface />
       <Head 
-        title="Cogniva Systems - Redesign Your Business for the AI Era | Premium AI Consulting"
-        description="From strategy to implementation, we help businesses future-proof operations with AI. Expert AI consulting for workflow automation, client portals, and predictive analytics."
-        keywords="AI Consulting, AI Audit, Business Transformation, AI Implementation, Workflow Automation, AI Strategy"
+        title="Cogniva Systems - AI Solutions for Law Firms | Legal Technology Consulting"
+        description="Transform your law firm with AI. We help attorneys and legal practices automate workflows, streamline case management, and deliver better client outcomes through intelligent technology."
+        keywords="Legal AI, Law Firm AI, Legal Technology, AI for Lawyers, Legal Automation, Case Management AI, Legal Document Automation"
         ogUrl="https://cognivasystems.com/"
       />
       
@@ -46,11 +46,11 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
           <FadeIn className="text-center">
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 leading-tight">
-              Redesign Your Business<br />
+              Redesign Your Law Firm<br />
               <span className="text-primary text-glow">for the AI Era</span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground mb-10 max-w-3xl mx-auto leading-relaxed">
-              From strategy to implementation, we help businesses future-proof operations with AI.
+              From case intake to document review, we help law firms automate workflows and deliver better client outcomes.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
@@ -58,7 +58,7 @@ export default function Home() {
                   className="inline-flex items-center justify-center rounded-lg text-lg font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 cursor-pointer button-hover glow-hover"
                   data-testid="button-hero-cta"
                 >
-                  Book AI Audit
+                  Book Legal AI Audit
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </span>
               </a>
@@ -67,7 +67,7 @@ export default function Home() {
                   className="inline-flex items-center justify-center rounded-lg text-lg font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-secondary text-secondary-foreground hover:bg-secondary/80 px-8 py-4 cursor-pointer"
                   data-testid="button-hero-secondary"
                 >
-                  Get AI Readiness Guide
+                  Get Law Firm AI Guide
                 </span>
               </Link>
             </div>
@@ -87,7 +87,7 @@ export default function Home() {
                 Our Three-Step Process
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                A proven methodology to transform your business with AI—from analysis to deployment.
+                A proven methodology to transform your law firm with AI—from analysis to deployment.
               </p>
             </div>
           </AnimatedSection>
@@ -101,26 +101,26 @@ export default function Home() {
                     <Target className="w-8 h-8 text-primary" />
                   </div>
                   <div className="text-sm font-bold text-primary mb-2">STEP 1</div>
-                  <h3 className="text-2xl font-bold text-foreground mb-4">AI Audit</h3>
+                  <h3 className="text-2xl font-bold text-foreground mb-4">Legal Practice Audit</h3>
                   <p className="text-muted-foreground leading-relaxed mb-6">
-                    We analyze your current workflows, identify bottlenecks, assess AI readiness, and highlight opportunities for transformation.
+                    We analyze your firm's workflows, identify inefficiencies in case management, assess AI readiness, and highlight automation opportunities.
                   </p>
                   <ul className="space-y-2 mt-auto">
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      Workflow & process analysis
+                      Case workflow analysis
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      Bottleneck identification
+                      Billing & admin bottlenecks
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      AI readiness assessment
+                      Legal tech readiness
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      Opportunity mapping
+                      Automation opportunities
                     </li>
                   </ul>
                 </CardContent>
@@ -135,22 +135,22 @@ export default function Home() {
                     <FileText className="w-8 h-8 text-primary" />
                   </div>
                   <div className="text-sm font-bold text-primary mb-2">STEP 2</div>
-                  <h3 className="text-2xl font-bold text-foreground mb-4">AI Solution Blueprint</h3>
+                  <h3 className="text-2xl font-bold text-foreground mb-4">Legal AI Blueprint</h3>
                   <p className="text-muted-foreground leading-relaxed mb-6">
-                    Receive a comprehensive roadmap of AI solutions, system integrations, and redesign recommendations tailored to your business.
+                    Receive a comprehensive roadmap of AI solutions, practice management integrations, and recommendations tailored to your firm.
                   </p>
                   <ul className="space-y-2 mt-auto">
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      Custom AI roadmap
+                      Custom legal AI roadmap
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      System integration plan
+                      Practice management integration
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      ROI projections
+                      Billable hours ROI analysis
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
@@ -169,22 +169,22 @@ export default function Home() {
                     <Rocket className="w-8 h-8 text-primary" />
                   </div>
                   <div className="text-sm font-bold text-primary mb-2">STEP 3</div>
-                  <h3 className="text-2xl font-bold text-foreground mb-4">Implementation & Change Management</h3>
+                  <h3 className="text-2xl font-bold text-foreground mb-4">Implementation & Training</h3>
                   <p className="text-muted-foreground leading-relaxed mb-6">
-                    Deploy workflows, set up private AI systems, train your teams, and monitor adoption to ensure lasting transformation.
+                    Deploy legal AI systems, train attorneys and staff, and ensure seamless adoption across your practice areas.
                   </p>
                   <ul className="space-y-2 mt-auto">
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      Workflow deployment
+                      Legal workflow deployment
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      Private AI system setup
+                      Secure AI system setup
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                      Team training & onboarding
+                      Attorney & staff training
                     </li>
                     <li className="flex items-start text-sm text-muted-foreground">
                       <CheckCircle className="w-4 h-4 text-primary mr-2 mt-0.5 flex-shrink-0" />
@@ -204,10 +204,10 @@ export default function Home() {
           <AnimatedSection>
             <div className="text-center mb-16">
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-                Transform Every Aspect of Your Business
+                Transform Every Aspect of Your Practice
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                From customer intake to internal knowledge management, AI can redesign how you work.
+                From client intake to case research, AI can redesign how your law firm operates.
               </p>
             </div>
           </AnimatedSection>
@@ -219,9 +219,9 @@ export default function Home() {
                   <div className="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-blue-500/20 transition-colors">
                     <Workflow className="w-6 h-6 text-blue-500" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-3">Intake Automation</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-3">Client Intake Automation</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">
-                    Automate client onboarding, data collection, and initial assessments—saving hours per intake.
+                    Automate new client onboarding, conflict checks, and initial case assessments—saving hours per matter.
                   </p>
                 </CardContent>
               </Card>
@@ -233,9 +233,9 @@ export default function Home() {
                   <div className="w-12 h-12 bg-purple-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-purple-500/20 transition-colors">
                     <Users className="w-6 h-6 text-purple-500" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-3">AI-Powered Client Portals</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-3">AI Client Portals</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">
-                    Give clients 24/7 access to information, status updates, and instant answers through intelligent portals.
+                    Give clients 24/7 access to case status, document requests, and instant answers through secure portals.
                   </p>
                 </CardContent>
               </Card>
@@ -247,9 +247,9 @@ export default function Home() {
                   <div className="w-12 h-12 bg-green-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-green-500/20 transition-colors">
                     <BarChart3 className="w-6 h-6 text-green-500" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-3">Predictive Analytics</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-3">Case Outcome Analytics</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">
-                    Forecast trends, identify risks, and make data-driven decisions with AI-powered insights.
+                    Analyze case precedents, predict outcomes, and make data-driven litigation strategies.
                   </p>
                 </CardContent>
               </Card>
@@ -261,9 +261,9 @@ export default function Home() {
                   <div className="w-12 h-12 bg-orange-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-orange-500/20 transition-colors">
                     <Database className="w-6 h-6 text-orange-500" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-3">Internal Knowledge Assistants</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-3">Legal Research Assistants</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">
-                    Deploy AI assistants that instantly retrieve company knowledge, policies, and procedures.
+                    Deploy AI assistants that instantly retrieve case law, statutes, and firm precedents.
                   </p>
                 </CardContent>
               </Card>
@@ -275,9 +275,9 @@ export default function Home() {
                   <div className="w-12 h-12 bg-cyan-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-cyan-500/20 transition-colors">
                     <FileText className="w-6 h-6 text-cyan-500" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-3">Document Processing</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-3">Contract & Document Review</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">
-                    Automatically extract, classify, and process documents—eliminating manual data entry.
+                    Automatically review contracts, extract key clauses, and flag risks—accelerating due diligence.
                   </p>
                 </CardContent>
               </Card>
@@ -289,9 +289,9 @@ export default function Home() {
                   <div className="w-12 h-12 bg-pink-500/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-pink-500/20 transition-colors">
                     <MessageSquare className="w-6 h-6 text-pink-500" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground mb-3">Smart Communication</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-3">Legal Drafting Assistant</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">
-                    Auto-generate responses, follow-ups, and reports that maintain your brand voice.
+                    Auto-generate legal documents, client updates, and court filings in your firm's style.
                   </p>
                 </CardContent>
               </Card>
@@ -306,10 +306,10 @@ export default function Home() {
           <AnimatedSection>
             <div className="text-center mb-16">
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-6">
-                Proven AI Transformation
+                Proven Results for Law Firms
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Across industries, our clients see measurable gains that redefine how business gets done.
+                Law firms using our AI solutions see measurable gains that redefine how legal work gets done.
               </p>
             </div>
           </AnimatedSection>
@@ -330,7 +330,7 @@ export default function Home() {
                   />
                   <h3 className="text-lg font-bold text-white mb-2">Hours Saved Annually</h3>
                   <p className="text-sm text-slate-400 leading-relaxed">
-                    Every client cuts hundreds of hours of repetitive work with AI-driven redesigns.
+                    Law firms cut hundreds of hours of repetitive legal work with AI-driven systems.
                   </p>
                 </div>
               </div>
@@ -351,7 +351,7 @@ export default function Home() {
                   />
                   <h3 className="text-lg font-bold text-white mb-2">Less Admin Work</h3>
                   <p className="text-sm text-slate-400 leading-relaxed">
-                    Operational overhead slashed — teams focus on growth, not paperwork.
+                    Administrative overhead slashed — attorneys focus on billable work, not paperwork.
                   </p>
                 </div>
               </div>
@@ -370,9 +370,9 @@ export default function Home() {
                     suffix="x" 
                     className="text-5xl font-extrabold bg-gradient-to-r from-purple-400 to-violet-400 bg-clip-text text-transparent mb-3" 
                   />
-                  <h3 className="text-lg font-bold text-white mb-2">Faster Processing</h3>
+                  <h3 className="text-lg font-bold text-white mb-2">Faster Document Review</h3>
                   <p className="text-sm text-slate-400 leading-relaxed">
-                    Documents, cases, and workflows move three times quicker with AI-enhanced systems.
+                    Contracts, discovery, and case documents reviewed three times faster with AI.
                   </p>
                 </div>
               </div>
@@ -393,7 +393,7 @@ export default function Home() {
                   />
                   <h3 className="text-lg font-bold text-white mb-2">Client Satisfaction</h3>
                   <p className="text-sm text-slate-400 leading-relaxed">
-                    Nearly every client reports higher efficiency, happier staff, and smoother operations.
+                    Law firms report higher client satisfaction with faster responses and better communication.
                   </p>
                 </div>
               </div>
@@ -409,10 +409,10 @@ export default function Home() {
           <AnimatedSection>
             <div className="text-center mb-16">
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-6">
-                Why Businesses Trust Cogniva Systems
+                Why Law Firms Trust Cogniva Systems
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto mt-8">
-                We combine strategic insight, technical execution, and risk-aware delivery to help you thrive in the AI era.
+                We combine legal industry expertise, technical execution, and security-first delivery to help your firm thrive in the AI era.
               </p>
             </div>
           </AnimatedSection>
