@@ -46,8 +46,17 @@ export class DatabaseStorage implements IStorage {
     const [contact] = await db
       .insert(contacts)
       .values({
-        ...contactData,
-        company: contactData.company || null
+        name: contactData.name,
+        email: contactData.email,
+        firmName: contactData.firmName,
+        countryCity: contactData.countryCity,
+        role: contactData.role,
+        firmSize: contactData.firmSize,
+        practiceArea: contactData.practiceArea,
+        helpNeeded: contactData.helpNeeded,
+        urgency: contactData.urgency,
+        currentTools: contactData.currentTools || [],
+        workflowDescription: contactData.workflowDescription
       })
       .returning();
     return contact;

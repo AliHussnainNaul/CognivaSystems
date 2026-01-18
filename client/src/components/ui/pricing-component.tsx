@@ -1,4 +1,5 @@
-import { Calendar } from "lucide-react"
+import { ArrowRight } from "lucide-react"
+import { Link } from "wouter"
 
 export default function PricingCards() {
   const LightCheckIcon = ({ className = "" }: { className?: string }) => (
@@ -22,17 +23,16 @@ export default function PricingCards() {
     </svg>
   )
 
-  const freeCallFeatures = [
-    "30-minute discovery call",
+  const assessmentFeatures = [
+    "Tailored AI recommendations",
     "Law firm needs assessment",
-    "AI opportunity overview",
+    "24-hour response time",
     "No commitment required"
   ]
 
   return (
     <div className="w-full">
       <div className="w-full max-w-[500px] mx-auto">
-        {/* Free Call Card - Light */}
         <div
           className={[
             "rounded-3xl p-2",
@@ -52,25 +52,22 @@ export default function PricingCards() {
           >
             <div className="mb-6 flex items-center justify-between">
               <div>
-                <h2 className="text-3xl font-bold tracking-tight text-neutral-900" data-testid="text-free-plan-title">Free Discovery</h2>
+                <h2 className="text-3xl font-bold tracking-tight text-neutral-900" data-testid="text-free-plan-title">Get Started</h2>
                 <p className="text-neutral-600 text-base leading-relaxed mt-1" data-testid="text-free-plan-description">
-                  Start your AI journey with a no-risk conversation.
+                  Tell us about your firm and we'll respond within 24 hours.
                 </p>
               </div>
               <span className="inline-flex items-center rounded-full border border-neutral-200 bg-white/70 px-3 py-1 text-xs font-medium text-neutral-700 backdrop-blur">
-                Risk-Free
+                No Commitment
               </span>
             </div>
 
             <div className="flex items-baseline mb-8">
-              <span className="text-5xl font-bold tracking-tighter text-neutral-900" data-testid="text-price-free">$0</span>
-              <span className="text-neutral-400 text-lg ml-1">/30 min</span>
+              <span className="text-3xl font-bold tracking-tighter text-neutral-900" data-testid="text-price-free">Free Assessment</span>
             </div>
 
-            <a
-              href="https://calendly.com/alihussnain16132/30min"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/contact"
               className={[
                 "w-full rounded-xl font-semibold text-base py-4",
                 "bg-neutral-900 text-white",
@@ -79,11 +76,11 @@ export default function PricingCards() {
                 "shadow-[0_4px_18px_-6px_rgba(0,0,0,0.4)]",
                 "ring-1 ring-inset ring-neutral-900/10",
               ].join(" ")}
-              data-testid="link-book-free-call"
+              data-testid="link-request-assessment"
             >
-              Book Free Call
-              <Calendar className="w-5 h-5 text-neutral-300" />
-            </a>
+              Request a Legal AI Assessment
+              <ArrowRight className="w-5 h-5 text-neutral-300" />
+            </Link>
           </div>
 
           <div
@@ -95,7 +92,7 @@ export default function PricingCards() {
             ].join(" ")}
           >
             <div className="space-y-3">
-              {freeCallFeatures.map((feature) => (
+              {assessmentFeatures.map((feature) => (
                 <div key={feature} className="flex items-start gap-3">
                   <LightCheckIcon className="w-4 h-4 flex-shrink-0 mt-0.5" />
                   <span className="text-neutral-800 text-sm font-medium">{feature}</span>

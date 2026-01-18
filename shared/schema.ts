@@ -13,8 +13,15 @@ export const contacts = pgTable("contacts", {
   id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),
   name: text("name").notNull(),
   email: text("email").notNull(),
-  company: text("company"),
-  message: text("message").notNull(),
+  firmName: text("firm_name").notNull(),
+  countryCity: text("country_city").notNull(),
+  role: text("role").notNull(),
+  firmSize: text("firm_size").notNull(),
+  practiceArea: text("practice_area").notNull(),
+  helpNeeded: text("help_needed").notNull(),
+  urgency: text("urgency").notNull(),
+  currentTools: text("current_tools").array(),
+  workflowDescription: text("workflow_description").notNull(),
   createdAt: timestamp("created_at").defaultNow().notNull(),
 });
 
@@ -79,6 +86,8 @@ export const insertUserSchema = createInsertSchema(users).pick({
 export const insertContactSchema = createInsertSchema(contacts).omit({
   id: true,
   createdAt: true,
+}).extend({
+  currentTools: z.array(z.string()).optional(),
 });
 
 export const insertTestimonialSchema = createInsertSchema(testimonials).omit({

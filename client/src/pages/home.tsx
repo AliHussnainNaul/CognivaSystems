@@ -53,15 +53,15 @@ export default function Home() {
               Empower your practice with AI-powered training and automation, designed specifically for legal professionals.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
+              <Link href="/contact">
                 <span 
                   className="inline-flex items-center justify-center rounded-lg text-lg font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 cursor-pointer button-hover glow-hover"
                   data-testid="button-hero-cta"
                 >
-                  Book Free Consultation
+                  Request a Legal AI Assessment
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </span>
-              </a>
+              </Link>
               <Link href="/services/training">
                 <span 
                   className="inline-flex items-center justify-center rounded-lg text-lg font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-secondary text-secondary-foreground hover:bg-secondary/80 px-8 py-4 cursor-pointer"
@@ -607,15 +607,15 @@ export default function Home() {
           {/* CTA Button */}
           <AnimatedSection delay={0.6}>
             <div className="text-center">
-              <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
+              <Link href="/contact">
                 <span 
                   className="inline-flex items-center justify-center rounded-lg text-lg font-semibold transition-all duration-300 bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white px-10 py-4 cursor-pointer shadow-lg shadow-blue-500/50 hover:shadow-blue-500/70 hover:-translate-y-1"
                   data-testid="button-why-partner-cta"
                 >
-                  Book a Legal AI Audit
+                  Request a Legal AI Assessment
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </span>
-              </a>
+              </Link>
               <p className="text-sm text-slate-400 mt-4">Discover how AI can transform your law firm</p>
             </div>
           </AnimatedSection>
@@ -636,15 +636,15 @@ export default function Home() {
                   Start with a comprehensive legal AI audit.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                  <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
+                  <Link href="/contact">
                     <span 
                       className="inline-flex items-center justify-center rounded-lg text-lg font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary hover:bg-primary/90 text-primary-foreground px-12 py-4 cursor-pointer button-hover glow-hover"
                       data-testid="button-final-cta"
                     >
-                      Book Legal AI Audit
+                      Request a Legal AI Assessment
                       <ArrowRight className="ml-2 h-5 w-5" />
                     </span>
-                  </a>
+                  </Link>
                   <Link href="/services/training">
                     <span 
                       className="inline-flex items-center justify-center rounded-lg text-lg font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-secondary text-secondary-foreground hover:bg-secondary/80 px-8 py-4 cursor-pointer"

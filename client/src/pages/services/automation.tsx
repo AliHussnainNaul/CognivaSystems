@@ -43,17 +43,12 @@ export default function AutomationServices() {
               and case management integrations that protect privilege and boost efficiency.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
+              <Link href="/contact">
                 <span className="inline-flex items-center justify-center rounded-lg text-lg font-semibold bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 cursor-pointer transition-colors">
-                  Request a Demo
+                  Request a Legal AI Assessment
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </span>
-              </a>
-              <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
-                <span className="inline-flex items-center justify-center rounded-lg text-lg font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 px-8 py-4 cursor-pointer transition-colors">
-                  Schedule Consultation
-                </span>
-              </a>
+              </Link>
             </div>
           </FadeIn>
         </div>
@@ -433,15 +428,15 @@ export default function AutomationServices() {
                   Ready to Automate Your Law Firm?
                 </h2>
                 <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
-                  Schedule a consultation to discuss which automation solutions would work best for your practice.
+                  Tell us about your automation needs and we'll respond within 24 hours with recommendations.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <a href="https://calendly.com/alihussnain16132/30min" target="_blank" rel="noopener noreferrer">
+                  <Link href="/contact">
                     <span className="inline-flex items-center justify-center rounded-lg text-lg font-semibold bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 cursor-pointer transition-colors">
-                      Schedule Consultation
+                      Request a Legal AI Assessment
                       <ArrowRight className="ml-2 h-5 w-5" />
                     </span>
-                  </a>
+                  </Link>
                   <Link href="/services/training">
                     <span className="inline-flex items-center justify-center rounded-lg text-lg font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 px-8 py-4 cursor-pointer transition-colors">
                       Explore Training Programs
