@@ -9,7 +9,7 @@ import { AnimatedSection } from "@/components/ui/animated-section";
 import { Head } from "@/components/Head";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
-import { Mail, MapPin, Phone, Calendar, Send } from "lucide-react";
+import { Mail, Phone, Send } from "lucide-react";
 import type { ContactFormData } from "@shared/schema";
 
 export default function Contact() {
@@ -61,11 +61,6 @@ export default function Contact() {
       icon: Mail,
       title: "Email",
       value: "ali@cognivasystems.com"
-    },
-    {
-      icon: MapPin,
-      title: "Location",
-      value: "7901 4TH ST N STE 25345, ST PETERSBURG, FL 33702"
     },
     {
       icon: Phone,
@@ -171,42 +166,6 @@ export default function Contact() {
               </Card>
             </AnimatedSection>
             
-            {/* Calendly Embed */}
-            <AnimatedSection delay={0.2}>
-              <Card className="p-8 border border-border">
-                <CardContent className="p-0">
-                  <h2 className="text-2xl font-bold text-foreground mb-6">Book a Legal AI Strategy Call</h2>
-                  <p className="text-muted-foreground mb-6">
-                    Prefer to talk directly? Schedule a free 30-minute consultation to discuss AI training or automation for your law firm.
-                  </p>
-                  
-                  {/* Calendly Embed */}
-                  <div className="bg-background rounded-lg overflow-hidden border border-border min-h-[600px]">
-                    <iframe
-                      src="https://calendly.com/alihussnain16132/30min"
-                      width="100%"
-                      height="600"
-                      frameBorder="0"
-                      title="Schedule a meeting with Cogniva"
-                      className="w-full"
-                      data-testid="calendly-embed"
-                    ></iframe>
-                  </div>
-                  
-                  <Card className="mt-6 p-4 bg-primary/5">
-                    <CardContent className="p-0">
-                      <h3 className="font-semibold text-foreground mb-2">What to Expect:</h3>
-                      <ul className="space-y-1 text-sm text-muted-foreground">
-                        <li>• Free 30-minute consultation</li>
-                        <li>• Discussion of your specific needs</li>
-                        <li>• Custom AI solution recommendations</li>
-                        <li>• Implementation timeline and pricing</li>
-                      </ul>
-                    </CardContent>
-                  </Card>
-                </CardContent>
-              </Card>
-            </AnimatedSection>
           </div>
           
           {/* Contact Information */}

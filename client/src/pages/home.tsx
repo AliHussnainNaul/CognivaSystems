@@ -622,26 +622,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Pricing Section */}
-      <section className="py-24 bg-gradient-to-b from-background to-muted/30">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <AnimatedSection>
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-6">
-                Start with a Free Discovery Call
-              </h2>
-              <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Book a 30-minute consultation to explore AI opportunities for your law firm. No commitment required.
-              </p>
-            </div>
-          </AnimatedSection>
-          
-          <AnimatedSection delay={0.2}>
-            <PricingCards />
-          </AnimatedSection>
-        </div>
-      </section>
-
       {/* Final CTA Section */}
       <section className="py-20 gradient-bg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

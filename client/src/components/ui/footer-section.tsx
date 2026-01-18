@@ -131,7 +131,7 @@ function Footerdemo() {
         </div>
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t pt-8 text-center md:flex-row">
           <p className="text-sm text-muted-foreground" data-testid="text-copyright">
-            © 2024 Cogniva Systems. All rights reserved.
+            © 2025 Cogniva Systems. All rights reserved.
           </p>
           <nav className="flex gap-4 text-sm">
             <span className="transition-colors hover:text-primary cursor-pointer" data-testid="link-privacy">
