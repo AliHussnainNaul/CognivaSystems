@@ -24,7 +24,7 @@ export default function PricingCards() {
 
   const freeCallFeatures = [
     "30-minute discovery call",
-    "Business needs assessment",
+    "Law firm needs assessment",
     "AI opportunity overview",
     "No commitment required"
   ]

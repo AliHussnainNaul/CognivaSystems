@@ -222,10 +222,10 @@ export default function CaseStudyDetail() {
           <Card className="mt-12 p-8 bg-gradient-to-r from-primary/5 to-primary/10 border-primary/20">
             <CardContent className="p-0 text-center">
               <h3 className="text-2xl font-bold text-foreground mb-4">
-                Want Similar Results for Your Business?
+                Want Similar Results for Your Law Firm?
               </h3>
               <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
-                Every business is unique, but the potential for AI transformation is universal. Let's discuss how we can create a custom solution for your specific challenges.
+                Every law firm is unique, but the potential for AI transformation is universal. Let's discuss how we can create a custom solution for your practice.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href="/contact">

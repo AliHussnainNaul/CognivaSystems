@@ -63,7 +63,7 @@ export function CaseStudiesSection() {
               Client Success Stories
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Real businesses achieving extraordinary results with AI transformation
+              Real law firms achieving extraordinary results with AI transformation
             </p>
           </div>
         </AnimatedSection>

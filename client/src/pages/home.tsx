@@ -198,7 +198,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* AI Business Redesign Use Cases */}
+      {/* Legal AI Redesign Use Cases */}
       <section className="py-20 bg-muted">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection>
@@ -402,7 +402,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Businesses Trust Cogniva Section */}
+      {/* Why Law Firms Trust Cogniva Section */}
       <section className="py-24 bg-white dark:bg-slate-950 relative overflow-hidden">
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

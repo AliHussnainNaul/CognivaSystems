@@ -1,6 +1,16 @@
 # Overview
 
-Cogniva is a modern AI consulting company website built as a full-stack React application. The project provides a professional corporate presence showcasing AI automation, infrastructure, and industry-specific solutions for businesses. The website features a clean, premium design with modern animations and a comprehensive contact system for lead generation.
+Cogniva Systems is a modern AI consulting company website built as a full-stack React application. The project provides a professional corporate presence specifically targeting lawyers and law firms, showcasing legal AI automation, document processing, and practice management solutions. The website features a clean, premium design with modern animations and a comprehensive contact system for lead generation.
+
+## Target Audience
+- Law firms of all sizes (solo practitioners to large firms)
+- Attorneys across all practice areas (litigation, corporate, family law, immigration, etc.)
+- Legal operations teams seeking AI modernization
+
+## Key Messaging
+- Hero: "Redesign Your Law Firm for the AI Era"
+- Tagline: "Legal AI Specialists - Helping Law Firms Thrive in the AI Era"
+- Focus on attorney-client privilege protection, bar ethics compliance, and legal-specific AI solutions
 
 # User Preferences
 

@@ -150,7 +150,7 @@ export default function Contact() {
                         id="message"
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                        placeholder="Tell us about your business and how we can help..."
+                        placeholder="Tell us about your law firm and how we can help..."
                         className="mt-2 min-h-[120px] resize-none"
                         data-testid="textarea-message"
                         required
