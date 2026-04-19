@@ -180,4 +180,54 @@ export class DatabaseStorage implements IStorage {
   }
 }
 
-export const storage = new DatabaseStorage();
+class MemStorage implements IStorage {
+  private users: User[] = [];
+  private contacts: Contact[] = [];
+  private testimonials: Testimonial[] = [];
+  private blogPosts: BlogPost[] = [];
+  private caseStudies: CaseStudy[] = [];
+  private nextId = 1;
+
+  async getUser(id: string) { return this.users.find(u => u.id === id); }
+  async getUserByUsername(username: string) { return this.users.find(u => u.username === username); }
+  async createUser(user: InsertUser): Promise<User> {
+    const u = { ...user, id: String(this.nextId++) } as User;
+    this.users.push(u);
+    return u;
+  }
+  async createContact(data: ContactFormData): Promise<Contact> {
+    const c = { ...data, id: this.nextId++, currentTools: data.currentTools || [], createdAt: new Date() } as Contact;
+    this.contacts.push(c);
+    return c;
+  }
+  async getContacts() { return this.contacts; }
+  async createTestimonial(data: TestimonialFormData): Promise<Testimonial> {
+    const t = { ...data, id: this.nextId++, createdAt: new Date() } as Testimonial;
+    this.testimonials.push(t);
+    return t;
+  }
+  async getTestimonials() { return this.testimonials; }
+  async getFeaturedTestimonials() { return this.testimonials.filter(t => t.featured).slice(0, 6); }
+  async createBlogPost(data: BlogPostFormData): Promise<BlogPost> {
+    const b = { ...data, id: this.nextId++, createdAt: new Date(), updatedAt: new Date() } as BlogPost;
+    this.blogPosts.push(b);
+    return b;
+  }
+  async getBlogPosts() { return this.blogPosts; }
+  async getPublishedBlogPosts() { return this.blogPosts.filter(b => b.published); }
+  async getFeaturedBlogPosts() { return this.blogPosts.filter(b => b.featured).slice(0, 3); }
+  async getBlogPostBySlug(slug: string) { return this.blogPosts.find(b => b.slug === slug); }
+  async createCaseStudy(data: CaseStudyFormData): Promise<CaseStudy> {
+    const c = { ...data, id: this.nextId++, createdAt: new Date(), updatedAt: new Date() } as CaseStudy;
+    this.caseStudies.push(c);
+    return c;
+  }
+  async getCaseStudies() { return this.caseStudies; }
+  async getPublishedCaseStudies() { return this.caseStudies.filter(c => c.published); }
+  async getFeaturedCaseStudies() { return this.caseStudies.filter(c => c.featured).slice(0, 3); }
+  async getCaseStudyBySlug(slug: string) { return this.caseStudies.find(c => c.slug === slug); }
+}
+
+export const storage: IStorage = process.env.DATABASE_URL
+  ? new DatabaseStorage()
+  : new MemStorage();
